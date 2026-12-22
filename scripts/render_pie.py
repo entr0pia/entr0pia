@@ -10,7 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from .config import EXCLUDED_LANGUAGES, LANGUAGE_ALIASES, LANGUAGE_COLORS
-from .render_svg import THEMES, build_inline_summary_svg, format_compact
+from .render_svg import DIVIDER_COLORS, THEMES, build_inline_summary_svg, format_compact
 
 TOP_N_LANGUAGES = 7
 
@@ -108,24 +108,38 @@ def _render_single_theme(
         color=t["muted"],
     )
 
-    # Compact two-column legend (up to 4 rows x 2 columns).
+    # Single right-aligned column for <= 4 items; two columns with divider for 5..8 items.
     n_items = len(slices)
-    rows_per_col = max(1, (n_items + 1) // 2)
+    two_cols = n_items > 4
+    rows_per_col = (n_items + 1) // 2 if two_cols else max(1, n_items)
     top_y = 134.0
     bottom_y = 38.0
     step = (top_y - bottom_y) / max(1, rows_per_col - 1) if rows_per_col > 1 else 0.0
-    if rows_per_col <= 2:
-        step = min(step, 34.0)
+    if rows_per_col <= 3:
+        step = min(step, 32.0)
         start_y = 86.0 + step * (rows_per_col - 1) / 2.0
     else:
         start_y = top_y
 
-    col_layouts = [
-        (256, 274, 456, 524),  # (dot_x, lang_x, lines_x, pct_x)
-        (564, 582, 764, 832),
-    ]
+    if two_cols:
+        col_layouts = [
+            (256, 274, 456, 524),  # (dot_x, lang_x, lines_x, pct_x)
+            (564, 582, 764, 832),
+        ]
+        line_top = start_y + 8.0
+        line_bottom = start_y - (rows_per_col - 1) * step - 8.0
+        bg_ax.plot(
+            [544, 544],
+            [line_bottom, line_top],
+            color=DIVIDER_COLORS[theme_name],
+            linewidth=0.9,
+            solid_capstyle="butt",
+        )
+    else:
+        col_layouts = [(508, 528, 754, 832)]
+
     for idx, (lang, val, color) in enumerate(slices):
-        col_idx = 0 if idx < rows_per_col else 1
+        col_idx = 0 if (not two_cols or idx < rows_per_col) else 1
         row_idx = idx if col_idx == 0 else idx - rows_per_col
         dot_x, lang_x, lines_x, pct_x = col_layouts[col_idx]
         y = start_y - row_idx * step
