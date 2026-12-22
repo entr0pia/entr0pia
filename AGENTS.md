@@ -20,7 +20,6 @@ GitHub Profile repository for `entr0pia`. A scheduled GitHub Action runs a Pytho
 ## Setup Commands
 
 - Install dependencies: `uv sync`
-- Install strictly from lockfile (CI): `uv sync --frozen`
 - Python requirement: `>=3.11` with `matplotlib`, `requests`, and `tzdata` (needed on Windows for `ZoneInfo("Asia/Shanghai")`).
 
 ## Common Commands
@@ -86,5 +85,5 @@ Run before submitting changes (no pytest suite is configured yet):
 ## CI/CD & Git
 
 - `.github/workflows/update-stats.yml` commits only `README.md`, `data/`, and `assets/` when `git diff --cached` is non-empty.
-- When changing dependencies in `pyproject.toml`, run `uv sync` and commit the updated `uv.lock` so `uv sync --frozen` succeeds in CI.
+- Dependencies in `pyproject.toml` use upper bounds (`<4`, `<3`); `uv.lock` is intentionally not tracked so CI resolves from official PyPI.
 - Do not run `git add`, `git commit`, `git push`, or `gh secret set` without explicit user approval.

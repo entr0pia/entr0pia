@@ -30,7 +30,9 @@ jobs:
           enable-cache: true
 
       - name: Install Python dependencies
-        run: uv sync --frozen
+        env:
+          UV_DEFAULT_INDEX: "https://pypi.org/simple"
+        run: uv sync
 
       - name: Generate stats and charts
         env:
