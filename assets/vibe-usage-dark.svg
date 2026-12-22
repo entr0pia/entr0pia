@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-label="Vibe Usage Heatmap">
-<text x="2.0" y="22.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><tspan fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">TOTAL</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">4.66B</tspan><tspan dx="4" fill="#8B949E" font-size="12.5" font-weight="400">tokens</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">ACTIVE DAYS</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">181</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">DAILY AVG</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">25.7M</tspan></text>
+<text x="2.0" y="22.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><tspan fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">TOTAL</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">4.66B</tspan><tspan dx="4" fill="#8B949E" font-size="12.5" font-weight="400">tokens</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">ACTIVE DAYS</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">181</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">DAILY AVG</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">25.8M</tspan></text>
 <text x="34.80" y="60.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Dec</text>
 <text x="65.00" y="60.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Jan</text>
 <text x="125.40" y="60.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Feb</text>
@@ -174,7 +174,7 @@
 <circle cx="372.20" cy="91.00" r="5.2" fill="#39DC9F"/>
 <circle cx="372.20" cy="106.00" r="5.2" fill="#009D64"/>
 <circle cx="372.20" cy="121.00" r="5.2" fill="#007A4D"/>
-<circle cx="372.20" cy="136.00" r="5.2" fill="#39DC9F"/>
+<circle cx="372.20" cy="136.00" r="5.2" fill="#16C482"/>
 <circle cx="372.20" cy="151.00" r="5.2" fill="#16C482"/>
 <circle cx="372.20" cy="166.00" r="5.2" fill="#0C5D3E"/>
 <circle cx="387.30" cy="76.00" r="5.2" fill="#21262D"/>
@@ -347,7 +347,7 @@
 <circle cx="734.60" cy="166.00" r="5.2" fill="#6EF2C0"/>
 <circle cx="749.70" cy="76.00" r="5.2" fill="#007A4D"/>
 <circle cx="749.70" cy="91.00" r="5.2" fill="#16C482"/>
-<circle cx="749.70" cy="106.00" r="5.2" fill="#39DC9F"/>
+<circle cx="749.70" cy="106.00" r="5.2" fill="#16C482"/>
 <circle cx="749.70" cy="121.00" r="5.2" fill="#16C482"/>
 <circle cx="749.70" cy="136.00" r="5.2" fill="#16C482"/>
 <circle cx="749.70" cy="151.00" r="5.2" fill="#0E442F"/>
