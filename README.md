@@ -1,15 +1,13 @@
 ## GitHub Stats
 
 <!-- GITHUB_STATS:START -->
-<table>
-  <tr>
-    <td width="168" align="center"><sub>COMMITS</sub><br/><h3>2,020</h3></td>
-    <td width="168" align="center"><sub>STARS</sub><br/><h3>2,448</h3></td>
-    <td width="168" align="center"><sub>ISSUES</sub><br/><h3>106</h3></td>
-    <td width="168" align="center"><sub>PULL REQUESTS</sub><br/><h3>67</h3></td>
-    <td width="168" align="center"><sub>CONTRIBUTED</sub><br/><h3>54</h3></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img alt="GitHub Stats" src="./assets/github-stats-light.svg" width="100%" />
+  </picture>
+</p>
 <!-- GITHUB_STATS:END -->
 
 ## Code Lines by Language

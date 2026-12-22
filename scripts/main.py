@@ -25,6 +25,7 @@ from .github_stats import (
     save_github_stats,
 )
 from .render_pie import render_language_pie_svgs
+from .render_stats import render_github_stats_svgs
 from .render_svg import format_compact, get_rolling_year_bounds, render_vibe_usage_svgs
 from .vibe_usage import update_vibe_usage_cache
 
@@ -72,21 +73,14 @@ def update_readme(
     vibe_data: dict[str, Any],
     readme_path: Path = README_PATH,
 ) -> None:
-    commits = int(stats_dict.get("total_commits", 0))
-    stars = int(stats_dict.get("total_stars", 0))
-    issues = int(stats_dict.get("total_issues", 0))
-    prs = int(stats_dict.get("total_prs", 0))
-    repos = int(stats_dict.get("contributed_repos", 0))
-    stats_table = (
-        "<table>\n"
-        "  <tr>\n"
-        f'    <td width="168" align="center"><sub>COMMITS</sub><br/><h3>{commits:,}</h3></td>\n'
-        f'    <td width="168" align="center"><sub>STARS</sub><br/><h3>{stars:,}</h3></td>\n'
-        f'    <td width="168" align="center"><sub>ISSUES</sub><br/><h3>{issues:,}</h3></td>\n'
-        f'    <td width="168" align="center"><sub>PULL REQUESTS</sub><br/><h3>{prs:,}</h3></td>\n'
-        f'    <td width="168" align="center"><sub>CONTRIBUTED</sub><br/><h3>{repos:,}</h3></td>\n'
-        "  </tr>\n"
-        "</table>"
+    stats_block = (
+        '<p align="center">\n'
+        "  <picture>\n"
+        '    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />\n'
+        '    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />\n'
+        '    <img alt="GitHub Stats" src="./assets/github-stats-light.svg" width="100%" />\n'
+        "  </picture>\n"
+        "</p>"
     )
 
     total_added = 0
@@ -123,7 +117,7 @@ def update_readme(
     )
 
     content = readme_path.read_text(encoding="utf-8")
-    content = _replace_section(content, "GITHUB_STATS", stats_table)
+    content = _replace_section(content, "GITHUB_STATS", stats_block)
     content = _replace_section(content, "CODE_LINES_SUMMARY", code_summary)
     content = _replace_section(content, "VIBE_SUMMARY", vibe_summary)
     readme_path.write_text(content, encoding="utf-8")
@@ -221,6 +215,7 @@ def main() -> None:
             )
 
     rendered = []
+    rendered.extend(render_github_stats_svgs(stats_dict, ASSETS_DIR))
     rendered.extend(render_language_pie_svgs(language_totals, ASSETS_DIR))
     rendered.extend(render_vibe_usage_svgs(vibe_data, ASSETS_DIR, tz_name=TIMEZONE_NAME))
     update_readme(stats_dict, language_totals, vibe_data)
