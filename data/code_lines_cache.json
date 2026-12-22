@@ -6,11 +6,11 @@
     "风沐白"
   ],
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-22T14:39:25+00:00",
+  "updated_at": "2026-12-22T21:27:25+00:00",
   "repos": {
     "entr0pia/LearnGraph": {
       "pushed_at": "2026-12-22T02:28:34Z",
-      "scanned_at": "2026-12-22T14:39:06+00:00",
+      "scanned_at": "2026-12-22T21:27:06+00:00",
       "commits": {
         "bf6468616bb3e95c": {
           "date": "2026-12-21",
@@ -29,9 +29,19 @@
       }
     },
     "entr0pia/entr0pia": {
-      "pushed_at": "2026-12-22T14:38:36Z",
-      "scanned_at": "2026-12-22T14:39:07+00:00",
+      "pushed_at": "2026-12-22T15:12:43Z",
+      "scanned_at": "2026-12-22T21:27:06+00:00",
       "commits": {
+        "2f0df6ff6f2b0a9c": {
+          "date": "2026-12-22",
+          "at": 1797950980,
+          "langs": {
+            "Python": [
+              91,
+              58
+            ]
+          }
+        },
         "47e60bbacf9e9d38": {
           "date": "2026-12-22",
           "at": 1797945588,
@@ -39,6 +49,16 @@
             "Python": [
               1709,
               0
+            ]
+          }
+        },
+        "4ec4aa55d5db27cc": {
+          "date": "2026-12-22",
+          "at": 1797951417,
+          "langs": {
+            "Python": [
+              24,
+              10
             ]
           }
         },
@@ -76,7 +96,7 @@
     },
     "entr0pia/dsh-plugin-bundle": {
       "pushed_at": "2026-12-19T03:46:25Z",
-      "scanned_at": "2026-12-22T14:39:06+00:00",
+      "scanned_at": "2026-12-22T21:27:05+00:00",
       "commits": {
         "3ea2bd0187e9a48f": {
           "date": "2026-11-21",
@@ -120,7 +140,7 @@
     },
     "entr0pia/vertext-ai-proxy": {
       "pushed_at": "2026-12-19T03:56:17Z",
-      "scanned_at": "2026-12-22T14:39:05+00:00",
+      "scanned_at": "2026-12-22T21:27:05+00:00",
       "commits": {
         "11b6aefeb28340cf": {
           "date": "2026-10-27",
@@ -3924,18 +3944,18 @@
       "commits": {}
     },
     "ScoopInstaller/Versions": {
-      "pushed_at": "2026-12-22T11:49:00Z",
-      "scanned_at": "2026-12-22T14:39:20+00:00",
+      "pushed_at": "2026-12-22T19:29:07Z",
+      "scanned_at": "2026-12-22T21:27:18+00:00",
       "commits": {}
     },
     "ScoopInstaller/Main": {
-      "pushed_at": "2026-12-22T14:29:25Z",
-      "scanned_at": "2026-12-22T14:39:23+00:00",
+      "pushed_at": "2026-12-22T20:24:04Z",
+      "scanned_at": "2026-12-22T21:27:21+00:00",
       "commits": {}
     },
     "anomalyco/opencode": {
-      "pushed_at": "2026-12-22T14:38:49Z",
-      "scanned_at": "2026-12-22T14:39:15+00:00",
+      "pushed_at": "2026-12-22T21:25:21Z",
+      "scanned_at": "2026-12-22T21:27:15+00:00",
       "commits": {}
     },
     "davnn/uv-pack": {
@@ -3961,7 +3981,7 @@
     },
     "HapeLee/legado-with-MD3": {
       "pushed_at": "2026-12-21T15:39:18Z",
-      "scanned_at": "2026-12-22T14:39:18+00:00",
+      "scanned_at": "2026-12-22T21:27:17+00:00",
       "commits": {
         "c5b7edeebe5a92f3": {
           "date": "2026-11-30",
@@ -4007,7 +4027,7 @@
     },
     "SunnyBoy-y/LearnGraph": {
       "pushed_at": "2026-12-22T13:41:15Z",
-      "scanned_at": "2026-12-22T14:39:20+00:00",
+      "scanned_at": "2026-12-22T21:27:18+00:00",
       "commits": {
         "bf6468616bb3e95c": {
           "date": "2026-12-21",
@@ -4026,8 +4046,8 @@
       }
     },
     "ScoopInstaller/Extras": {
-      "pushed_at": "2026-12-22T14:22:45Z",
-      "scanned_at": "2026-12-22T14:39:25+00:00",
+      "pushed_at": "2026-12-22T20:24:07Z",
+      "scanned_at": "2026-12-22T21:27:25+00:00",
       "commits": {}
     },
     "private:1ac5475e3acbf2e1": {
@@ -4563,8 +4583,8 @@
       }
     },
     "entr0pia/SwitchyOmega-Whitelist": {
-      "pushed_at": "2026-12-21T19:46:20Z",
-      "scanned_at": "2026-12-22T14:39:05+00:00",
+      "pushed_at": "2026-12-22T14:40:43Z",
+      "scanned_at": "2026-12-22T21:27:05+00:00",
       "commits": {
         "e24edfab9204f7cd": {
           "date": "2021-01-08",
@@ -4711,8 +4731,8 @@
   },
   "totals": {
     "Python": [
-      52179,
-      2273
+      52294,
+      2341
     ],
     "Kotlin": [
       8707,
