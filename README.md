@@ -1,4 +1,4 @@
-### GitHub Stats
+**GitHub Stats**
 
 <!-- GITHUB_STATS:START -->
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 <!-- GITHUB_STATS:END -->
 
-### Code Lines by Language
+**Code Lines by Language**
 
 <!-- CODE_LINES_SUMMARY:START -->
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 <!-- CODE_LINES_SUMMARY:END -->
 
-### Token Usage
+**Token Usage**
 
 <!-- VIBE_SUMMARY:START -->
 <p align="center">
