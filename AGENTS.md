@@ -49,7 +49,7 @@ On Windows PowerShell, prefix with `$env:PYTHONUTF8=1;` to avoid encoding issues
 
 ## Caching & Idempotency Rules
 
-- Both `code_lines_cache.json` and `vibe_usage_cache.json` store daily buckets keyed by `YYYY-MM-DD` in `STATS_TIMEZONE`.
+- `code_lines_cache.json` (schema v2) stores per-repo commits keyed by hashed SHA-256 commit ID with `date`, `at` (author timestamp), and `langs`, deduplicating across repositories by commit ID and `(at, langs)` fingerprint during total aggregation. `vibe_usage_cache.json` stores daily buckets keyed by `YYYY-MM-DD` in `STATS_TIMEZONE`.
 - First run scans full history (`vibe_usage` starts at `2026-01-01`). Subsequent runs overwrite only the last `INCREMENTAL_DAYS` days and recompute totals from daily buckets so re-runs never double-count.
 - `code_lines.py` skips cloning already-cached repos whose `pushed_at` is unchanged and older than the cutoff.
 - Never write fake or sample data into `data/code_lines_cache.json`. `--demo-code-lines` must leave that file untouched so the first CI run executes a real full scan.

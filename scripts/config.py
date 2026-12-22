@@ -21,7 +21,7 @@ INCREMENTAL_DAYS = max(1, int(os.getenv("INCREMENTAL_DAYS", "3")))
 VIBE_USAGE_START_DATE = "2026-01-01"
 VIBE_USAGE_API_URL = "https://vibefriends.com/api/usage"
 
-CODE_LINES_SCHEMA_VERSION = 1
+CODE_LINES_SCHEMA_VERSION = 2
 
 DEMO_LANGUAGE_TOTALS: dict[str, list[int]] = {
     "Python": [48210, 19420],

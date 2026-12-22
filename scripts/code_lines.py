@@ -5,7 +5,6 @@ import hashlib
 import json
 import subprocess
 import tempfile
-from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -77,8 +76,8 @@ def scan_git_dir(
     since_ts: int | None = None,
     min_date: str | None = None,
     timeout: int = 180,
-) -> dict[str, dict[str, list[int]]]:
-    """Run git log --numstat on a git/bare repo and aggregate [added, deleted] by date/lang."""
+) -> dict[str, dict[str, Any]]:
+    """Run git log --numstat on a git/bare repo and return per-commit language stats."""
     cmd = [
         "git",
         "--git-dir",
@@ -92,7 +91,7 @@ def scan_git_dir(
         cmd.append(f"--since=@{since_ts}")
     for pattern in author_patterns:
         cmd.append(f"--author={pattern}")
-    cmd.extend(["--numstat", "--pretty=tformat:COMMIT\t%H\t%ct"])
+    cmd.extend(["--numstat", "--pretty=tformat:COMMIT\t%H\t%at\t%ct"])
 
     result = subprocess.run(
         cmd,
@@ -109,9 +108,9 @@ def scan_git_dir(
         raise RuntimeError(f"git log failed with exit code {result.returncode}: {stderr[:200]}")
 
     tz = ZoneInfo(tz_name)
-    daily: dict[str, dict[str, list[int]]] = defaultdict(dict)
+    commits: dict[str, dict[str, Any]] = {}
     seen_shas: set[str] = set()
-    current_date: str | None = None
+    current_cid: str | None = None
     skip_commit = False
 
     for line in result.stdout.splitlines():
@@ -119,31 +118,33 @@ def scan_git_dir(
             continue
         if line.startswith("COMMIT\t"):
             parts = line.split("\t")
-            if len(parts) < 3:
+            if len(parts) < 4:
                 skip_commit = True
-                current_date = None
+                current_cid = None
                 continue
-            sha, ct_str = parts[1], parts[2]
+            sha, at_str, ct_str = parts[1], parts[2], parts[3]
             if sha in seen_shas:
                 skip_commit = True
-                current_date = None
+                current_cid = None
                 continue
             seen_shas.add(sha)
             try:
+                at_ts = int(at_str)
                 commit_date = datetime.fromtimestamp(int(ct_str), tz=tz).strftime("%Y-%m-%d")
             except ValueError:
                 skip_commit = True
-                current_date = None
+                current_cid = None
                 continue
             if min_date and commit_date < min_date:
                 skip_commit = True
-                current_date = None
+                current_cid = None
             else:
                 skip_commit = False
-                current_date = commit_date
+                current_cid = hashlib.sha256(sha.encode("utf-8")).hexdigest()[:16]
+                commits[current_cid] = {"date": commit_date, "at": at_ts, "langs": {}}
             continue
 
-        if skip_commit or current_date is None:
+        if skip_commit or current_cid is None:
             continue
 
         parts = line.split("\t", 2)
@@ -160,27 +161,63 @@ def scan_git_dir(
             deleted = int(deleted_str)
         except ValueError:
             continue
-        bucket = daily[current_date].get(lang)
+        langs_map = commits[current_cid]["langs"]
+        bucket = langs_map.get(lang)
         if bucket is None:
-            daily[current_date][lang] = [added, deleted]
+            langs_map[lang] = [added, deleted]
         else:
             bucket[0] += added
             bucket[1] += deleted
 
-    return {date_str: dict(langs) for date_str, langs in sorted(daily.items())}
+    # Drop commits touching only ignored files to keep the cache compact.
+    filtered = {
+        cid: info
+        for cid, info in commits.items()
+        if info["langs"]
+    }
+    return dict(sorted(filtered.items(), key=lambda item: (item[1]["date"], item[0])))
 
 
-def _aggregate_totals(repos_cache: dict[str, Any]) -> dict[str, list[int]]:
+def _aggregate_totals(repos_cache: dict[str, Any]) -> tuple[dict[str, list[int]], int, int]:
+    """Aggregate [added, deleted] per language with cross-repo commit deduplication."""
     totals: dict[str, list[int]] = {}
-    for entry in repos_cache.values():
-        for langs in (entry.get("daily") or {}).values():
+    seen_cids: set[str] = set()
+    other_repo_fps: set[tuple[int, tuple[tuple[str, int, int], ...]]] = set()
+    unique_commits = 0
+    deduped_commits = 0
+
+    ordered_repos = sorted(
+        repos_cache.items(),
+        key=lambda item: (item[0].startswith("private:"), item[0].lower()),
+    )
+    for _, entry in ordered_repos:
+        repo_fps: list[tuple[int, tuple[tuple[str, int, int], ...]]] = []
+        for cid, info in (entry.get("commits") or {}).items():
+            langs = info.get("langs") or {}
+            if not langs:
+                continue
+            at_ts = int(info.get("at", 0) or 0)
+            fp = (
+                at_ts,
+                tuple(sorted((lang, int(c[0]), int(c[1])) for lang, c in langs.items())),
+            )
+            if cid in seen_cids or (at_ts > 0 and fp in other_repo_fps):
+                deduped_commits += 1
+                continue
+            seen_cids.add(cid)
+            if at_ts > 0:
+                repo_fps.append(fp)
+            unique_commits += 1
             for lang, counts in langs.items():
                 if lang not in totals:
                     totals[lang] = [int(counts[0]), int(counts[1])]
                 else:
                     totals[lang][0] += int(counts[0])
                     totals[lang][1] += int(counts[1])
-    return dict(sorted(totals.items(), key=lambda item: (-item[1][0], item[0])))
+        other_repo_fps.update(repo_fps)
+
+    sorted_totals = dict(sorted(totals.items(), key=lambda item: (-item[1][0], item[0])))
+    return sorted_totals, unique_commits, deduped_commits
 
 
 def _load_existing_cache(
@@ -237,7 +274,7 @@ def _process_single_repo(
 ) -> tuple[str, dict[str, Any], str]:
     is_incremental = existing_entry is not None and not force_full
     if local_repo_path is not None:
-        fresh_daily = scan_git_dir(
+        fresh_commits = scan_git_dir(
             local_repo_path,
             author_patterns=author_patterns,
             tz_name=tz_name,
@@ -249,7 +286,7 @@ def _process_single_repo(
         with tempfile.TemporaryDirectory(prefix="entr0pia_stats_") as tmp:
             bare_dir = Path(tmp) / "repo.git"
             clone_bare_blobless(url, bare_dir, token=token)
-            fresh_daily = scan_git_dir(
+            fresh_commits = scan_git_dir(
                 bare_dir,
                 author_patterns=author_patterns,
                 tz_name=tz_name,
@@ -258,21 +295,21 @@ def _process_single_repo(
             )
 
     if is_incremental and existing_entry is not None:
-        merged_daily = {
-            date_str: langs
-            for date_str, langs in (existing_entry.get("daily") or {}).items()
-            if date_str < window_start_str
+        merged_commits = {
+            cid: info
+            for cid, info in (existing_entry.get("commits") or {}).items()
+            if (info.get("date") or "") < window_start_str
         }
-        merged_daily.update(fresh_daily)
+        merged_commits.update(fresh_commits)
         mode = "incremental"
     else:
-        merged_daily = fresh_daily
+        merged_commits = fresh_commits
         mode = "full"
 
     entry = {
         "pushed_at": repo.pushed_at,
         "scanned_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "daily": dict(sorted(merged_daily.items())),
+        "commits": dict(sorted(merged_commits.items(), key=lambda item: (item[1]["date"], item[0]))),
     }
     return repo_key, entry, mode
 
@@ -362,7 +399,8 @@ def update_code_lines_cache(
     cache["author_patterns"] = patterns
     cache["timezone"] = tz_name
     cache["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    cache["totals"] = _aggregate_totals(repos_cache)
+    totals, unique_commits, deduped_commits = _aggregate_totals(repos_cache)
+    cache["totals"] = totals
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(
@@ -371,6 +409,7 @@ def update_code_lines_cache(
     )
     print(
         f"[code_lines] done: full={full_count}, incremental={inc_count}, "
-        f"skipped={skipped}, failed={failed_count}"
+        f"skipped={skipped}, failed={failed_count}, "
+        f"unique_commits={unique_commits}, deduped_commits={deduped_commits}"
     )
     return cache
