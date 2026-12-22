@@ -13,7 +13,7 @@ GitHub Profile repository for `entr0pia`. A scheduled GitHub Action runs a Pytho
 - `scripts/render_svg.py`: Pure-SVG generator for the rolling 53-week `Vibe Usage` dot-matrix heatmap (`assets/vibe-usage-{light,dark}.svg`) and `get_rolling_year_bounds()`.
 - `scripts/render_pie.py`: `matplotlib` (`Agg`, `svg.fonttype="none"`) transparent donut chart generator (`assets/languages-{light,dark}.svg`).
 - `scripts/main.py`: CLI entrypoint coordinating API fetches, cache updates, SVG rendering, and `README.md` marker replacements.
-- `.github/workflows/update-stats.yml`: Daily cron (`0 18 * * *`, 02:00 Asia/Shanghai) and manual `workflow_dispatch` with optional `force_full` boolean input.
+- `.github/workflows/update-stats.yml`: Daily cron (`17 16 * * *`, 00:17 Asia/Shanghai) and manual `workflow_dispatch` with optional `force_full` boolean input.
 - `data/`: Committed JSON caches (`github_stats.json`, `vibe_usage_cache.json`, and `code_lines_cache.json` once first real scan runs on CI).
 - `assets/`: Committed theme-aware transparent SVGs (`languages-{light,dark}.svg`, `vibe-usage-{light,dark}.svg`).
 
