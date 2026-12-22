@@ -1,0 +1,61 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Runs daily at 02:00 Asia/Shanghai (18:00 UTC)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+    inputs:
+      force_full:
+        description: "Rebuild all caches from scratch (full scan)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --frozen
+
+      - name: Generate stats and charts
+        env:
+          PYTHONUTF8: "1"
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          VIBE_USAGE_TOKEN: ${{ secrets.VIBE_USAGE_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          AUTHOR_PATTERNS: "entr0pia,u0jglqhh@duck.com,风沐白"
+          STATS_TIMEZONE: "Asia/Shanghai"
+          INCREMENTAL_DAYS: "3"
+        run: |
+          if [ "${{ inputs.force_full }}" = "true" ]; then
+            uv run python -m scripts.main --force-full
+          else
+            uv run python -m scripts.main
+          fi
+
+      - name: Commit and push updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/ assets/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update profile stats and charts"
+          git push

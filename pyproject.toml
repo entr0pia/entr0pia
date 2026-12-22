@@ -1,0 +1,10 @@
+[project]
+name = "entr0pia-profile-stats"
+version = "0.1.0"
+description = "Automated GitHub profile stats, code lines by language, and Vibe Usage heatmap generator."
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9",
+    "requests>=2.32",
+    "tzdata>=2024.1",
+]

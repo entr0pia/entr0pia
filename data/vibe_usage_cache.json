@@ -1,0 +1,2506 @@
+{
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-22T12:20:22+00:00",
+  "daily": {
+    "2026-01-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-07": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-08": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-11": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-17": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-19": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-20": {
+      "total_tokens": 11008,
+      "cached_input_tokens": 28792,
+      "cache_creation_tokens": 0,
+      "all_tokens": 39800,
+      "estimated_cost": 0.013665
+    },
+    "2026-01-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-26": {
+      "total_tokens": 15760,
+      "cached_input_tokens": 11742,
+      "cache_creation_tokens": 0,
+      "all_tokens": 27502,
+      "estimated_cost": 0.005674
+    },
+    "2026-01-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-28": {
+      "total_tokens": 17475,
+      "cached_input_tokens": 5909,
+      "cache_creation_tokens": 0,
+      "all_tokens": 23384,
+      "estimated_cost": 0.005796
+    },
+    "2026-01-29": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-30": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-01-31": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-03": {
+      "total_tokens": 156498,
+      "cached_input_tokens": 458050,
+      "cache_creation_tokens": 0,
+      "all_tokens": 614548,
+      "estimated_cost": 0.369385
+    },
+    "2026-02-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-07": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-08": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-11": {
+      "total_tokens": 11213,
+      "cached_input_tokens": 34922,
+      "cache_creation_tokens": 0,
+      "all_tokens": 46135,
+      "estimated_cost": 0.0
+    },
+    "2026-02-12": {
+      "total_tokens": 59583,
+      "cached_input_tokens": 35453,
+      "cache_creation_tokens": 0,
+      "all_tokens": 95036,
+      "estimated_cost": 0.152358
+    },
+    "2026-02-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-17": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-19": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-20": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-02-28": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-02": {
+      "total_tokens": 213249,
+      "cached_input_tokens": 208231,
+      "cache_creation_tokens": 0,
+      "all_tokens": 421480,
+      "estimated_cost": 0.822648
+    },
+    "2026-03-03": {
+      "total_tokens": 70052,
+      "cached_input_tokens": 56443,
+      "cache_creation_tokens": 0,
+      "all_tokens": 126495,
+      "estimated_cost": 0.263137
+    },
+    "2026-03-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-05": {
+      "total_tokens": 3950056,
+      "cached_input_tokens": 10642124,
+      "cache_creation_tokens": 0,
+      "all_tokens": 14592180,
+      "estimated_cost": 15.874093
+    },
+    "2026-03-06": {
+      "total_tokens": 181472,
+      "cached_input_tokens": 285590,
+      "cache_creation_tokens": 0,
+      "all_tokens": 467062,
+      "estimated_cost": 0.437888
+    },
+    "2026-03-07": {
+      "total_tokens": 220110,
+      "cached_input_tokens": 399963,
+      "cache_creation_tokens": 0,
+      "all_tokens": 620073,
+      "estimated_cost": 0.277471
+    },
+    "2026-03-08": {
+      "total_tokens": 33345,
+      "cached_input_tokens": 91917,
+      "cache_creation_tokens": 0,
+      "all_tokens": 125262,
+      "estimated_cost": 0.013054
+    },
+    "2026-03-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-11": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-17": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-19": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-20": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-28": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-29": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-30": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-03-31": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-01": {
+      "total_tokens": 398424,
+      "cached_input_tokens": 429900,
+      "cache_creation_tokens": 0,
+      "all_tokens": 828324,
+      "estimated_cost": 0.23012
+    },
+    "2026-04-02": {
+      "total_tokens": 24767,
+      "cached_input_tokens": 6378,
+      "cache_creation_tokens": 0,
+      "all_tokens": 31145,
+      "estimated_cost": 0.013737
+    },
+    "2026-04-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-04": {
+      "total_tokens": 19830,
+      "cached_input_tokens": 43657,
+      "cache_creation_tokens": 0,
+      "all_tokens": 63487,
+      "estimated_cost": 0.013223
+    },
+    "2026-04-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-07": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-08": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-11": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-12": {
+      "total_tokens": 1878272,
+      "cached_input_tokens": 9193909,
+      "cache_creation_tokens": 0,
+      "all_tokens": 11072181,
+      "estimated_cost": 1.647914
+    },
+    "2026-04-13": {
+      "total_tokens": 2145395,
+      "cached_input_tokens": 1815135,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3960530,
+      "estimated_cost": 3.0366
+    },
+    "2026-04-14": {
+      "total_tokens": 533683,
+      "cached_input_tokens": 381948,
+      "cache_creation_tokens": 0,
+      "all_tokens": 915631,
+      "estimated_cost": 0.301476
+    },
+    "2026-04-15": {
+      "total_tokens": 66389,
+      "cached_input_tokens": 103638,
+      "cache_creation_tokens": 0,
+      "all_tokens": 170027,
+      "estimated_cost": 0.043744
+    },
+    "2026-04-16": {
+      "total_tokens": 2058366,
+      "cached_input_tokens": 16875719,
+      "cache_creation_tokens": 39482,
+      "all_tokens": 18973567,
+      "estimated_cost": 1.942786
+    },
+    "2026-04-17": {
+      "total_tokens": 656791,
+      "cached_input_tokens": 2752773,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3409564,
+      "estimated_cost": 0.671009
+    },
+    "2026-04-18": {
+      "total_tokens": 664013,
+      "cached_input_tokens": 3160527,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3824540,
+      "estimated_cost": 0.647741
+    },
+    "2026-04-19": {
+      "total_tokens": 284963,
+      "cached_input_tokens": 1061299,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1346262,
+      "estimated_cost": 0.213774
+    },
+    "2026-04-20": {
+      "total_tokens": 980151,
+      "cached_input_tokens": 4385618,
+      "cache_creation_tokens": 0,
+      "all_tokens": 5365769,
+      "estimated_cost": 0.835525
+    },
+    "2026-04-21": {
+      "total_tokens": 490594,
+      "cached_input_tokens": 1057853,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1548447,
+      "estimated_cost": 0.420422
+    },
+    "2026-04-22": {
+      "total_tokens": 1442498,
+      "cached_input_tokens": 9388527,
+      "cache_creation_tokens": 0,
+      "all_tokens": 10831025,
+      "estimated_cost": 1.289058
+    },
+    "2026-04-23": {
+      "total_tokens": 185718,
+      "cached_input_tokens": 389146,
+      "cache_creation_tokens": 0,
+      "all_tokens": 574864,
+      "estimated_cost": 0.129934
+    },
+    "2026-04-24": {
+      "total_tokens": 83962,
+      "cached_input_tokens": 328069,
+      "cache_creation_tokens": 0,
+      "all_tokens": 412031,
+      "estimated_cost": 0.069512
+    },
+    "2026-04-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-04-28": {
+      "total_tokens": 577592,
+      "cached_input_tokens": 2384526,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2962118,
+      "estimated_cost": 0.445325
+    },
+    "2026-04-29": {
+      "total_tokens": 32007,
+      "cached_input_tokens": 9461,
+      "cache_creation_tokens": 0,
+      "all_tokens": 41468,
+      "estimated_cost": 0.019122
+    },
+    "2026-04-30": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-04": {
+      "total_tokens": 83408,
+      "cached_input_tokens": 283904,
+      "cache_creation_tokens": 0,
+      "all_tokens": 367312,
+      "estimated_cost": 0.040348
+    },
+    "2026-05-05": {
+      "total_tokens": 59793,
+      "cached_input_tokens": 324672,
+      "cache_creation_tokens": 0,
+      "all_tokens": 384465,
+      "estimated_cost": 0.028998
+    },
+    "2026-05-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-07": {
+      "total_tokens": 6169976,
+      "cached_input_tokens": 62081313,
+      "cache_creation_tokens": 0,
+      "all_tokens": 68251289,
+      "estimated_cost": 4.558936
+    },
+    "2026-05-08": {
+      "total_tokens": 484597,
+      "cached_input_tokens": 5956032,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6440629,
+      "estimated_cost": 0.245034
+    },
+    "2026-05-09": {
+      "total_tokens": 399441,
+      "cached_input_tokens": 1351783,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1751224,
+      "estimated_cost": 0.197775
+    },
+    "2026-05-10": {
+      "total_tokens": 1369177,
+      "cached_input_tokens": 22050368,
+      "cache_creation_tokens": 0,
+      "all_tokens": 23419545,
+      "estimated_cost": 0.707442
+    },
+    "2026-05-11": {
+      "total_tokens": 1806629,
+      "cached_input_tokens": 48846144,
+      "cache_creation_tokens": 0,
+      "all_tokens": 50652773,
+      "estimated_cost": 1.019676
+    },
+    "2026-05-12": {
+      "total_tokens": 621594,
+      "cached_input_tokens": 13793216,
+      "cache_creation_tokens": 0,
+      "all_tokens": 14414810,
+      "estimated_cost": 0.349148
+    },
+    "2026-05-13": {
+      "total_tokens": 1514695,
+      "cached_input_tokens": 17247744,
+      "cache_creation_tokens": 0,
+      "all_tokens": 18762439,
+      "estimated_cost": 0.763248
+    },
+    "2026-05-14": {
+      "total_tokens": 447686,
+      "cached_input_tokens": 10492992,
+      "cache_creation_tokens": 0,
+      "all_tokens": 10940678,
+      "estimated_cost": 0.247666
+    },
+    "2026-05-15": {
+      "total_tokens": 22812,
+      "cached_input_tokens": 24384,
+      "cache_creation_tokens": 0,
+      "all_tokens": 47196,
+      "estimated_cost": 0.010117
+    },
+    "2026-05-16": {
+      "total_tokens": 2222810,
+      "cached_input_tokens": 19918741,
+      "cache_creation_tokens": 0,
+      "all_tokens": 22141551,
+      "estimated_cost": 2.283885
+    },
+    "2026-05-17": {
+      "total_tokens": 13858422,
+      "cached_input_tokens": 104999682,
+      "cache_creation_tokens": 0,
+      "all_tokens": 118858104,
+      "estimated_cost": 15.296474
+    },
+    "2026-05-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-19": {
+      "total_tokens": 61827,
+      "cached_input_tokens": 405729,
+      "cache_creation_tokens": 0,
+      "all_tokens": 467556,
+      "estimated_cost": 0.066052
+    },
+    "2026-05-20": {
+      "total_tokens": 1943462,
+      "cached_input_tokens": 10350663,
+      "cache_creation_tokens": 0,
+      "all_tokens": 12294125,
+      "estimated_cost": 1.839392
+    },
+    "2026-05-21": {
+      "total_tokens": 59045,
+      "cached_input_tokens": 148638,
+      "cache_creation_tokens": 0,
+      "all_tokens": 207683,
+      "estimated_cost": 0.010556
+    },
+    "2026-05-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-05-25": {
+      "total_tokens": 1507908,
+      "cached_input_tokens": 37505472,
+      "cache_creation_tokens": 0,
+      "all_tokens": 39013380,
+      "estimated_cost": 0.846591
+    },
+    "2026-05-26": {
+      "total_tokens": 367588,
+      "cached_input_tokens": 7243776,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7611364,
+      "estimated_cost": 0.20489
+    },
+    "2026-05-27": {
+      "total_tokens": 170316,
+      "cached_input_tokens": 1738752,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1909068,
+      "estimated_cost": 0.08466
+    },
+    "2026-05-28": {
+      "total_tokens": 1717727,
+      "cached_input_tokens": 18406656,
+      "cache_creation_tokens": 0,
+      "all_tokens": 20124383,
+      "estimated_cost": 0.854388
+    },
+    "2026-05-29": {
+      "total_tokens": 265739,
+      "cached_input_tokens": 7641280,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7907019,
+      "estimated_cost": 0.163937
+    },
+    "2026-05-30": {
+      "total_tokens": 19521,
+      "cached_input_tokens": 102400,
+      "cache_creation_tokens": 0,
+      "all_tokens": 121921,
+      "estimated_cost": 0.009393
+    },
+    "2026-05-31": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-01": {
+      "total_tokens": 637939,
+      "cached_input_tokens": 19906240,
+      "cache_creation_tokens": 0,
+      "all_tokens": 20544179,
+      "estimated_cost": 0.378888
+    },
+    "2026-06-02": {
+      "total_tokens": 646737,
+      "cached_input_tokens": 16185920,
+      "cache_creation_tokens": 0,
+      "all_tokens": 16832657,
+      "estimated_cost": 0.362679
+    },
+    "2026-06-03": {
+      "total_tokens": 271282,
+      "cached_input_tokens": 2164288,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2435570,
+      "estimated_cost": 0.131031
+    },
+    "2026-06-04": {
+      "total_tokens": 340822,
+      "cached_input_tokens": 9028096,
+      "cache_creation_tokens": 0,
+      "all_tokens": 9368918,
+      "estimated_cost": 0.201589
+    },
+    "2026-06-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-07": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-08": {
+      "total_tokens": 281227,
+      "cached_input_tokens": 6542976,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6824203,
+      "estimated_cost": 0.163217
+    },
+    "2026-06-09": {
+      "total_tokens": 53007,
+      "cached_input_tokens": 791744,
+      "cache_creation_tokens": 0,
+      "all_tokens": 844751,
+      "estimated_cost": 0.027091
+    },
+    "2026-06-10": {
+      "total_tokens": 54780,
+      "cached_input_tokens": 365504,
+      "cache_creation_tokens": 0,
+      "all_tokens": 420284,
+      "estimated_cost": 0.025982
+    },
+    "2026-06-11": {
+      "total_tokens": 25446,
+      "cached_input_tokens": 48384,
+      "cache_creation_tokens": 0,
+      "all_tokens": 73830,
+      "estimated_cost": 0.01146
+    },
+    "2026-06-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-17": {
+      "total_tokens": 326297,
+      "cached_input_tokens": 3429952,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3756249,
+      "estimated_cost": 0.167553
+    },
+    "2026-06-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-19": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-20": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-28": {
+      "total_tokens": 19044,
+      "cached_input_tokens": 163712,
+      "cache_creation_tokens": 0,
+      "all_tokens": 182756,
+      "estimated_cost": 0.009796
+    },
+    "2026-06-29": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-06-30": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-02": {
+      "total_tokens": 107513,
+      "cached_input_tokens": 1958144,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2065657,
+      "estimated_cost": 0.059495
+    },
+    "2026-07-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-04": {
+      "total_tokens": 60623,
+      "cached_input_tokens": 4373760,
+      "cache_creation_tokens": 0,
+      "all_tokens": 4434383,
+      "estimated_cost": 0.046899
+    },
+    "2026-07-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-06": {
+      "total_tokens": 313775,
+      "cached_input_tokens": 5060992,
+      "cache_creation_tokens": 0,
+      "all_tokens": 5374767,
+      "estimated_cost": 0.166196
+    },
+    "2026-07-07": {
+      "total_tokens": 106753,
+      "cached_input_tokens": 826880,
+      "cache_creation_tokens": 0,
+      "all_tokens": 933633,
+      "estimated_cost": 0.050062
+    },
+    "2026-07-08": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-11": {
+      "total_tokens": 39579,
+      "cached_input_tokens": 193728,
+      "cache_creation_tokens": 0,
+      "all_tokens": 233307,
+      "estimated_cost": 0.018745
+    },
+    "2026-07-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-17": {
+      "total_tokens": 49564,
+      "cached_input_tokens": 115648,
+      "cache_creation_tokens": 0,
+      "all_tokens": 165212,
+      "estimated_cost": 0.016814
+    },
+    "2026-07-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-19": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-20": {
+      "total_tokens": 40868,
+      "cached_input_tokens": 367232,
+      "cache_creation_tokens": 0,
+      "all_tokens": 408100,
+      "estimated_cost": 0.021304
+    },
+    "2026-07-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-24": {
+      "total_tokens": 351655,
+      "cached_input_tokens": 513578,
+      "cache_creation_tokens": 0,
+      "all_tokens": 865233,
+      "estimated_cost": 0.724087
+    },
+    "2026-07-25": {
+      "total_tokens": 16027,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 16027,
+      "estimated_cost": 0.025486
+    },
+    "2026-07-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-27": {
+      "total_tokens": 110529,
+      "cached_input_tokens": 78849,
+      "cache_creation_tokens": 0,
+      "all_tokens": 189378,
+      "estimated_cost": 0.206949
+    },
+    "2026-07-28": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-29": {
+      "total_tokens": 678836,
+      "cached_input_tokens": 1116638,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1795474,
+      "estimated_cost": 1.29647
+    },
+    "2026-07-30": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-07-31": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-01": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-03": {
+      "total_tokens": 58731,
+      "cached_input_tokens": 100467,
+      "cache_creation_tokens": 0,
+      "all_tokens": 159198,
+      "estimated_cost": 0.030397
+    },
+    "2026-08-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-05": {
+      "total_tokens": 166338,
+      "cached_input_tokens": 70056,
+      "cache_creation_tokens": 0,
+      "all_tokens": 236394,
+      "estimated_cost": 0.244843
+    },
+    "2026-08-06": {
+      "total_tokens": 3478784,
+      "cached_input_tokens": 14956426,
+      "cache_creation_tokens": 0,
+      "all_tokens": 18435210,
+      "estimated_cost": 9.254038
+    },
+    "2026-08-07": {
+      "total_tokens": 1829564,
+      "cached_input_tokens": 8113680,
+      "cache_creation_tokens": 0,
+      "all_tokens": 9943244,
+      "estimated_cost": 4.285926
+    },
+    "2026-08-08": {
+      "total_tokens": 547540,
+      "cached_input_tokens": 748314,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1295854,
+      "estimated_cost": 1.022838
+    },
+    "2026-08-09": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-10": {
+      "total_tokens": 1365454,
+      "cached_input_tokens": 4660160,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6025614,
+      "estimated_cost": 2.843715
+    },
+    "2026-08-11": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-12": {
+      "total_tokens": 59955,
+      "cached_input_tokens": 118943,
+      "cache_creation_tokens": 0,
+      "all_tokens": 178898,
+      "estimated_cost": 0.123368
+    },
+    "2026-08-13": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-14": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-15": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-16": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-17": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-18": {
+      "total_tokens": 1495418,
+      "cached_input_tokens": 6985665,
+      "cache_creation_tokens": 0,
+      "all_tokens": 8481083,
+      "estimated_cost": 3.753973
+    },
+    "2026-08-19": {
+      "total_tokens": 1375086,
+      "cached_input_tokens": 5928837,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7303923,
+      "estimated_cost": 3.369117
+    },
+    "2026-08-20": {
+      "total_tokens": 73497,
+      "cached_input_tokens": 272776,
+      "cache_creation_tokens": 0,
+      "all_tokens": 346273,
+      "estimated_cost": 0.214912
+    },
+    "2026-08-21": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-22": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-23": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-24": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-26": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-27": {
+      "total_tokens": 44543,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 44543,
+      "estimated_cost": 0.006875
+    },
+    "2026-08-28": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-08-29": {
+      "total_tokens": 502148,
+      "cached_input_tokens": 1252650,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1754798,
+      "estimated_cost": 0.989557
+    },
+    "2026-08-30": {
+      "total_tokens": 49250,
+      "cached_input_tokens": 44499,
+      "cache_creation_tokens": 0,
+      "all_tokens": 93749,
+      "estimated_cost": 0.084126
+    },
+    "2026-08-31": {
+      "total_tokens": 571482,
+      "cached_input_tokens": 2098885,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2670367,
+      "estimated_cost": 1.075116
+    },
+    "2026-09-01": {
+      "total_tokens": 1454936,
+      "cached_input_tokens": 2876734,
+      "cache_creation_tokens": 0,
+      "all_tokens": 4331670,
+      "estimated_cost": 2.740088
+    },
+    "2026-09-02": {
+      "total_tokens": 81712,
+      "cached_input_tokens": 18687,
+      "cache_creation_tokens": 0,
+      "all_tokens": 100399,
+      "estimated_cost": 0.127849
+    },
+    "2026-09-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-05": {
+      "total_tokens": 311555,
+      "cached_input_tokens": 1046941,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1358496,
+      "estimated_cost": 0.70775
+    },
+    "2026-09-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-07": {
+      "total_tokens": 890180,
+      "cached_input_tokens": 15864223,
+      "cache_creation_tokens": 0,
+      "all_tokens": 16754403,
+      "estimated_cost": 4.544781
+    },
+    "2026-09-08": {
+      "total_tokens": 12766935,
+      "cached_input_tokens": 140164455,
+      "cache_creation_tokens": 0,
+      "all_tokens": 152931390,
+      "estimated_cost": 44.291388
+    },
+    "2026-09-09": {
+      "total_tokens": 3347507,
+      "cached_input_tokens": 45181122,
+      "cache_creation_tokens": 0,
+      "all_tokens": 48528629,
+      "estimated_cost": 13.701095
+    },
+    "2026-09-10": {
+      "total_tokens": 1816237,
+      "cached_input_tokens": 11999867,
+      "cache_creation_tokens": 0,
+      "all_tokens": 13816104,
+      "estimated_cost": 5.961929
+    },
+    "2026-09-11": {
+      "total_tokens": 8513750,
+      "cached_input_tokens": 76225504,
+      "cache_creation_tokens": 0,
+      "all_tokens": 84739254,
+      "estimated_cost": 29.467441
+    },
+    "2026-09-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-13": {
+      "total_tokens": 1095295,
+      "cached_input_tokens": 6367293,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7462588,
+      "estimated_cost": 2.94447
+    },
+    "2026-09-14": {
+      "total_tokens": 620426,
+      "cached_input_tokens": 3670095,
+      "cache_creation_tokens": 0,
+      "all_tokens": 4290521,
+      "estimated_cost": 1.748255
+    },
+    "2026-09-15": {
+      "total_tokens": 6047247,
+      "cached_input_tokens": 45315141,
+      "cache_creation_tokens": 0,
+      "all_tokens": 51362388,
+      "estimated_cost": 17.620358
+    },
+    "2026-09-16": {
+      "total_tokens": 85988,
+      "cached_input_tokens": 65097,
+      "cache_creation_tokens": 0,
+      "all_tokens": 151085,
+      "estimated_cost": 0.164277
+    },
+    "2026-09-17": {
+      "total_tokens": 7469145,
+      "cached_input_tokens": 58470370,
+      "cache_creation_tokens": 0,
+      "all_tokens": 65939515,
+      "estimated_cost": 21.350457
+    },
+    "2026-09-18": {
+      "total_tokens": 21595,
+      "cached_input_tokens": 16274,
+      "cache_creation_tokens": 0,
+      "all_tokens": 37869,
+      "estimated_cost": 0.039694
+    },
+    "2026-09-19": {
+      "total_tokens": 24886,
+      "cached_input_tokens": 12210,
+      "cache_creation_tokens": 0,
+      "all_tokens": 37096,
+      "estimated_cost": 0.054101
+    },
+    "2026-09-20": {
+      "total_tokens": 59775,
+      "cached_input_tokens": 48848,
+      "cache_creation_tokens": 0,
+      "all_tokens": 108623,
+      "estimated_cost": 0.119634
+    },
+    "2026-09-21": {
+      "total_tokens": 4339313,
+      "cached_input_tokens": 23953929,
+      "cache_creation_tokens": 0,
+      "all_tokens": 28293242,
+      "estimated_cost": 11.399277
+    },
+    "2026-09-22": {
+      "total_tokens": 2093273,
+      "cached_input_tokens": 9119748,
+      "cache_creation_tokens": 0,
+      "all_tokens": 11213021,
+      "estimated_cost": 5.385264
+    },
+    "2026-09-23": {
+      "total_tokens": 11734734,
+      "cached_input_tokens": 55605063,
+      "cache_creation_tokens": 0,
+      "all_tokens": 67339797,
+      "estimated_cost": 28.888188
+    },
+    "2026-09-24": {
+      "total_tokens": 29003,
+      "cached_input_tokens": 28488,
+      "cache_creation_tokens": 0,
+      "all_tokens": 57491,
+      "estimated_cost": 0.06738
+    },
+    "2026-09-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-26": {
+      "total_tokens": 17397705,
+      "cached_input_tokens": 110008380,
+      "cache_creation_tokens": 0,
+      "all_tokens": 127406085,
+      "estimated_cost": 46.370711
+    },
+    "2026-09-27": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-09-28": {
+      "total_tokens": 2385193,
+      "cached_input_tokens": 19814726,
+      "cache_creation_tokens": 0,
+      "all_tokens": 22199919,
+      "estimated_cost": 7.478024
+    },
+    "2026-09-29": {
+      "total_tokens": 1040221,
+      "cached_input_tokens": 3556058,
+      "cache_creation_tokens": 0,
+      "all_tokens": 4596279,
+      "estimated_cost": 2.513296
+    },
+    "2026-09-30": {
+      "total_tokens": 1756374,
+      "cached_input_tokens": 9196095,
+      "cache_creation_tokens": 0,
+      "all_tokens": 10952469,
+      "estimated_cost": 5.490695
+    },
+    "2026-10-01": {
+      "total_tokens": 504586,
+      "cached_input_tokens": 631132,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1135718,
+      "estimated_cost": 0.951203
+    },
+    "2026-10-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-03": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-04": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-05": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-06": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-07": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-08": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-09": {
+      "total_tokens": 224142,
+      "cached_input_tokens": 978665,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1202807,
+      "estimated_cost": 0.603853
+    },
+    "2026-10-10": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-11": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-12": {
+      "total_tokens": 5795909,
+      "cached_input_tokens": 96869824,
+      "cache_creation_tokens": 0,
+      "all_tokens": 102665733,
+      "estimated_cost": 26.752637
+    },
+    "2026-10-13": {
+      "total_tokens": 15484750,
+      "cached_input_tokens": 142387722,
+      "cache_creation_tokens": 0,
+      "all_tokens": 157872472,
+      "estimated_cost": 51.175149
+    },
+    "2026-10-14": {
+      "total_tokens": 9593394,
+      "cached_input_tokens": 94177136,
+      "cache_creation_tokens": 0,
+      "all_tokens": 103770530,
+      "estimated_cost": 32.106684
+    },
+    "2026-10-15": {
+      "total_tokens": 7984994,
+      "cached_input_tokens": 84124256,
+      "cache_creation_tokens": 0,
+      "all_tokens": 92109250,
+      "estimated_cost": 28.008407
+    },
+    "2026-10-16": {
+      "total_tokens": 4435011,
+      "cached_input_tokens": 67743324,
+      "cache_creation_tokens": 0,
+      "all_tokens": 72178335,
+      "estimated_cost": 19.173809
+    },
+    "2026-10-17": {
+      "total_tokens": 2315753,
+      "cached_input_tokens": 54060333,
+      "cache_creation_tokens": 0,
+      "all_tokens": 56376086,
+      "estimated_cost": 12.744841
+    },
+    "2026-10-18": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-19": {
+      "total_tokens": 4177238,
+      "cached_input_tokens": 63224814,
+      "cache_creation_tokens": 0,
+      "all_tokens": 67402052,
+      "estimated_cost": 17.966334
+    },
+    "2026-10-20": {
+      "total_tokens": 1788840,
+      "cached_input_tokens": 18857156,
+      "cache_creation_tokens": 0,
+      "all_tokens": 20645996,
+      "estimated_cost": 6.632657
+    },
+    "2026-10-21": {
+      "total_tokens": 2438272,
+      "cached_input_tokens": 33598916,
+      "cache_creation_tokens": 0,
+      "all_tokens": 36037188,
+      "estimated_cost": 10.097243
+    },
+    "2026-10-22": {
+      "total_tokens": 8258346,
+      "cached_input_tokens": 120203530,
+      "cache_creation_tokens": 0,
+      "all_tokens": 128461876,
+      "estimated_cost": 34.068658
+    },
+    "2026-10-23": {
+      "total_tokens": 2427629,
+      "cached_input_tokens": 18423555,
+      "cache_creation_tokens": 0,
+      "all_tokens": 20851184,
+      "estimated_cost": 7.082683
+    },
+    "2026-10-24": {
+      "total_tokens": 1211250,
+      "cached_input_tokens": 16235010,
+      "cache_creation_tokens": 0,
+      "all_tokens": 17446260,
+      "estimated_cost": 5.216038
+    },
+    "2026-10-25": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-10-26": {
+      "total_tokens": 3594635,
+      "cached_input_tokens": 38196413,
+      "cache_creation_tokens": 0,
+      "all_tokens": 41791048,
+      "estimated_cost": 12.309978
+    },
+    "2026-10-27": {
+      "total_tokens": 5113241,
+      "cached_input_tokens": 98579487,
+      "cache_creation_tokens": 0,
+      "all_tokens": 103692728,
+      "estimated_cost": 25.008404
+    },
+    "2026-10-28": {
+      "total_tokens": 5162282,
+      "cached_input_tokens": 102555515,
+      "cache_creation_tokens": 0,
+      "all_tokens": 107717797,
+      "estimated_cost": 25.621634
+    },
+    "2026-10-29": {
+      "total_tokens": 911799,
+      "cached_input_tokens": 5507483,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6419282,
+      "estimated_cost": 2.587312
+    },
+    "2026-10-30": {
+      "total_tokens": 1845277,
+      "cached_input_tokens": 29863455,
+      "cache_creation_tokens": 0,
+      "all_tokens": 31708732,
+      "estimated_cost": 8.716213
+    },
+    "2026-10-31": {
+      "total_tokens": 4795051,
+      "cached_input_tokens": 55843989,
+      "cache_creation_tokens": 0,
+      "all_tokens": 60639040,
+      "estimated_cost": 20.266669
+    },
+    "2026-11-01": {
+      "total_tokens": 6056677,
+      "cached_input_tokens": 105895633,
+      "cache_creation_tokens": 0,
+      "all_tokens": 111952310,
+      "estimated_cost": 28.567789
+    },
+    "2026-11-02": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-11-03": {
+      "total_tokens": 1261764,
+      "cached_input_tokens": 11816977,
+      "cache_creation_tokens": 0,
+      "all_tokens": 13078741,
+      "estimated_cost": 4.211445
+    },
+    "2026-11-04": {
+      "total_tokens": 3693672,
+      "cached_input_tokens": 55851743,
+      "cache_creation_tokens": 0,
+      "all_tokens": 59545415,
+      "estimated_cost": 15.14284
+    },
+    "2026-11-05": {
+      "total_tokens": 952585,
+      "cached_input_tokens": 4746629,
+      "cache_creation_tokens": 0,
+      "all_tokens": 5699214,
+      "estimated_cost": 3.694615
+    },
+    "2026-11-06": {
+      "total_tokens": 6953534,
+      "cached_input_tokens": 77533770,
+      "cache_creation_tokens": 0,
+      "all_tokens": 84487304,
+      "estimated_cost": 28.89089
+    },
+    "2026-11-07": {
+      "total_tokens": 2473422,
+      "cached_input_tokens": 61270054,
+      "cache_creation_tokens": 0,
+      "all_tokens": 63743476,
+      "estimated_cost": 14.192357
+    },
+    "2026-11-08": {
+      "total_tokens": 5189266,
+      "cached_input_tokens": 55261783,
+      "cache_creation_tokens": 0,
+      "all_tokens": 60451049,
+      "estimated_cost": 22.309369
+    },
+    "2026-11-09": {
+      "total_tokens": 1335448,
+      "cached_input_tokens": 13626117,
+      "cache_creation_tokens": 0,
+      "all_tokens": 14961565,
+      "estimated_cost": 5.335145
+    },
+    "2026-11-10": {
+      "total_tokens": 5292484,
+      "cached_input_tokens": 68308131,
+      "cache_creation_tokens": 0,
+      "all_tokens": 73600615,
+      "estimated_cost": 19.759466
+    },
+    "2026-11-11": {
+      "total_tokens": 6906652,
+      "cached_input_tokens": 87955263,
+      "cache_creation_tokens": 0,
+      "all_tokens": 94861915,
+      "estimated_cost": 26.229957
+    },
+    "2026-11-12": {
+      "total_tokens": 3906081,
+      "cached_input_tokens": 34516988,
+      "cache_creation_tokens": 0,
+      "all_tokens": 38423069,
+      "estimated_cost": 12.110033
+    },
+    "2026-11-13": {
+      "total_tokens": 3197528,
+      "cached_input_tokens": 35190365,
+      "cache_creation_tokens": 0,
+      "all_tokens": 38387893,
+      "estimated_cost": 10.857397
+    },
+    "2026-11-14": {
+      "total_tokens": 9361615,
+      "cached_input_tokens": 246347049,
+      "cache_creation_tokens": 0,
+      "all_tokens": 255708664,
+      "estimated_cost": 53.890746
+    },
+    "2026-11-15": {
+      "total_tokens": 255242,
+      "cached_input_tokens": 2027179,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2282421,
+      "estimated_cost": 0.867438
+    },
+    "2026-11-16": {
+      "total_tokens": 1703545,
+      "cached_input_tokens": 15696856,
+      "cache_creation_tokens": 0,
+      "all_tokens": 17400401,
+      "estimated_cost": 5.634748
+    },
+    "2026-11-17": {
+      "total_tokens": 714742,
+      "cached_input_tokens": 19204009,
+      "cache_creation_tokens": 0,
+      "all_tokens": 19918751,
+      "estimated_cost": 4.401113
+    },
+    "2026-11-18": {
+      "total_tokens": 1303139,
+      "cached_input_tokens": 10327471,
+      "cache_creation_tokens": 0,
+      "all_tokens": 11630610,
+      "estimated_cost": 3.769743
+    },
+    "2026-11-19": {
+      "total_tokens": 865788,
+      "cached_input_tokens": 7070826,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7936614,
+      "estimated_cost": 2.587642
+    },
+    "2026-11-20": {
+      "total_tokens": 20461,
+      "cached_input_tokens": 15542,
+      "cache_creation_tokens": 0,
+      "all_tokens": 36003,
+      "estimated_cost": 0.036917
+    },
+    "2026-11-21": {
+      "total_tokens": 6817190,
+      "cached_input_tokens": 63846953,
+      "cache_creation_tokens": 0,
+      "all_tokens": 70664143,
+      "estimated_cost": 19.94457
+    },
+    "2026-11-22": {
+      "total_tokens": 835747,
+      "cached_input_tokens": 6736785,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7572532,
+      "estimated_cost": 2.175292
+    },
+    "2026-11-23": {
+      "total_tokens": 416653,
+      "cached_input_tokens": 5185505,
+      "cache_creation_tokens": 0,
+      "all_tokens": 5602158,
+      "estimated_cost": 1.434444
+    },
+    "2026-11-24": {
+      "total_tokens": 3922818,
+      "cached_input_tokens": 35945685,
+      "cache_creation_tokens": 0,
+      "all_tokens": 39868503,
+      "estimated_cost": 20.436535
+    },
+    "2026-11-25": {
+      "total_tokens": 2865250,
+      "cached_input_tokens": 29924220,
+      "cache_creation_tokens": 0,
+      "all_tokens": 32789470,
+      "estimated_cost": 17.729579
+    },
+    "2026-11-26": {
+      "total_tokens": 1285623,
+      "cached_input_tokens": 6553260,
+      "cache_creation_tokens": 0,
+      "all_tokens": 7838883,
+      "estimated_cost": 5.62891
+    },
+    "2026-11-27": {
+      "total_tokens": 2907199,
+      "cached_input_tokens": 28983605,
+      "cache_creation_tokens": 0,
+      "all_tokens": 31890804,
+      "estimated_cost": 15.680313
+    },
+    "2026-11-28": {
+      "total_tokens": 1634716,
+      "cached_input_tokens": 22618199,
+      "cache_creation_tokens": 0,
+      "all_tokens": 24252915,
+      "estimated_cost": 10.041931
+    },
+    "2026-11-29": {
+      "total_tokens": 4370319,
+      "cached_input_tokens": 125473517,
+      "cache_creation_tokens": 0,
+      "all_tokens": 129843836,
+      "estimated_cost": 19.860061
+    },
+    "2026-11-30": {
+      "total_tokens": 4577581,
+      "cached_input_tokens": 36688411,
+      "cache_creation_tokens": 0,
+      "all_tokens": 41265992,
+      "estimated_cost": 13.949622
+    },
+    "2026-12-01": {
+      "total_tokens": 1178999,
+      "cached_input_tokens": 10571149,
+      "cache_creation_tokens": 0,
+      "all_tokens": 11750148,
+      "estimated_cost": 5.048229
+    },
+    "2026-12-02": {
+      "total_tokens": 2816294,
+      "cached_input_tokens": 29881202,
+      "cache_creation_tokens": 0,
+      "all_tokens": 32697496,
+      "estimated_cost": 12.544925
+    },
+    "2026-12-03": {
+      "total_tokens": 664454,
+      "cached_input_tokens": 4541106,
+      "cache_creation_tokens": 0,
+      "all_tokens": 5205560,
+      "estimated_cost": 3.257817
+    },
+    "2026-12-04": {
+      "total_tokens": 762733,
+      "cached_input_tokens": 3103143,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3865876,
+      "estimated_cost": 3.24523
+    },
+    "2026-12-05": {
+      "total_tokens": 1783494,
+      "cached_input_tokens": 9526627,
+      "cache_creation_tokens": 0,
+      "all_tokens": 11310121,
+      "estimated_cost": 7.367072
+    },
+    "2026-12-06": {
+      "total_tokens": 175650,
+      "cached_input_tokens": 172403,
+      "cache_creation_tokens": 0,
+      "all_tokens": 348053,
+      "estimated_cost": 0.559638
+    },
+    "2026-12-07": {
+      "total_tokens": 1765453,
+      "cached_input_tokens": 14066212,
+      "cache_creation_tokens": 0,
+      "all_tokens": 15831665,
+      "estimated_cost": 7.168502
+    },
+    "2026-12-08": {
+      "total_tokens": 368772,
+      "cached_input_tokens": 2261168,
+      "cache_creation_tokens": 0,
+      "all_tokens": 2629940,
+      "estimated_cost": 2.504659
+    },
+    "2026-12-09": {
+      "total_tokens": 4153007,
+      "cached_input_tokens": 37552886,
+      "cache_creation_tokens": 0,
+      "all_tokens": 41705893,
+      "estimated_cost": 23.344714
+    },
+    "2026-12-10": {
+      "total_tokens": 4210087,
+      "cached_input_tokens": 52740613,
+      "cache_creation_tokens": 0,
+      "all_tokens": 56950700,
+      "estimated_cost": 27.659357
+    },
+    "2026-12-11": {
+      "total_tokens": 3175260,
+      "cached_input_tokens": 18820228,
+      "cache_creation_tokens": 0,
+      "all_tokens": 21995488,
+      "estimated_cost": 14.162617
+    },
+    "2026-12-12": {
+      "total_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 0,
+      "estimated_cost": 0.0
+    },
+    "2026-12-13": {
+      "total_tokens": 7894357,
+      "cached_input_tokens": 162165921,
+      "cache_creation_tokens": 0,
+      "all_tokens": 170060278,
+      "estimated_cost": 39.493131
+    },
+    "2026-12-14": {
+      "total_tokens": 5908977,
+      "cached_input_tokens": 127943271,
+      "cache_creation_tokens": 0,
+      "all_tokens": 133852248,
+      "estimated_cost": 22.612897
+    },
+    "2026-12-15": {
+      "total_tokens": 3763817,
+      "cached_input_tokens": 35188569,
+      "cache_creation_tokens": 0,
+      "all_tokens": 38952386,
+      "estimated_cost": 10.018574
+    },
+    "2026-12-16": {
+      "total_tokens": 213076,
+      "cached_input_tokens": 2928223,
+      "cache_creation_tokens": 0,
+      "all_tokens": 3141299,
+      "estimated_cost": 0.803351
+    },
+    "2026-12-17": {
+      "total_tokens": 317179,
+      "cached_input_tokens": 1197184,
+      "cache_creation_tokens": 0,
+      "all_tokens": 1514363,
+      "estimated_cost": 1.477603
+    },
+    "2026-12-18": {
+      "total_tokens": 693887,
+      "cached_input_tokens": 6016403,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6710290,
+      "estimated_cost": 4.089406
+    },
+    "2026-12-19": {
+      "total_tokens": 956566,
+      "cached_input_tokens": 5552141,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6508707,
+      "estimated_cost": 3.21212
+    },
+    "2026-12-20": {
+      "total_tokens": 82004,
+      "cached_input_tokens": 0,
+      "cache_creation_tokens": 0,
+      "all_tokens": 82004,
+      "estimated_cost": 0.938664
+    },
+    "2026-12-21": {
+      "total_tokens": 12129781,
+      "cached_input_tokens": 94040862,
+      "cache_creation_tokens": 0,
+      "all_tokens": 106170643,
+      "estimated_cost": 30.743205
+    },
+    "2026-12-22": {
+      "total_tokens": 491919,
+      "cached_input_tokens": 6153722,
+      "cache_creation_tokens": 0,
+      "all_tokens": 6645641,
+      "estimated_cost": 1.663136
+    }
+  },
+  "summary": {
+    "all_tokens": 4642108679,
+    "total_tokens": 386815393,
+    "cached_input_tokens": 4255253804,
+    "estimated_cost": 1302.998,
+    "active_days": 181,
+    "tracked_days": 356
+  }
+}
