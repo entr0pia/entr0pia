@@ -54,7 +54,7 @@ def build_github_stats_svg(
 ) -> str:
     t = THEMES[theme_name]
     divider = DIVIDER_COLORS[theme_name]
-    width, height = 840, 96
+    width, height = 840, 74
 
     items = [
         ("commits", "COMMITS", int(stats_dict.get("total_commits", 0))),
@@ -65,11 +65,11 @@ def build_github_stats_svg(
     ]
 
     col_w = width / len(items)
-    icon_size = 15.0
+    icon_size = 14.0
     icon_scale = icon_size / 16.0
-    icon_top = 13.0
-    label_y = 46.5
-    value_y = 79.0
+    icon_top = 8.0
+    label_y = 36.5
+    value_y = 64.0
 
     parts: list[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -79,7 +79,7 @@ def build_github_stats_svg(
     for idx in range(1, len(items)):
         dx = idx * col_w
         parts.append(
-            f'<line x1="{dx:.1f}" y1="18" x2="{dx:.1f}" y2="{height - 18}" '
+            f'<line x1="{dx:.1f}" y1="14" x2="{dx:.1f}" y2="{height - 14}" '
             f'stroke="{divider}" stroke-width="1" />'
         )
 
@@ -96,12 +96,12 @@ def build_github_stats_svg(
 
         parts.append(
             f'<text x="{cx:.1f}" y="{label_y:.1f}" text-anchor="middle" '
-            f'font-family="{FONT_SANS}" font-size="10.5" font-weight="600" '
-            f'letter-spacing="1.1" fill="{t["muted"]}">{escape(label)}</text>'
+            f'font-family="{FONT_SANS}" font-size="10" font-weight="600" '
+            f'letter-spacing="1.0" fill="{t["muted"]}">{escape(label)}</text>'
         )
         parts.append(
             f'<text x="{cx:.1f}" y="{value_y:.1f}" text-anchor="middle" '
-            f'font-family="{FONT_SANS}" font-size="27" font-weight="700" '
+            f'font-family="{FONT_SANS}" font-size="24" font-weight="700" '
             f'letter-spacing="-0.4" fill="{t["title"]}">{escape(f"{value:,}")}</text>'
         )
 

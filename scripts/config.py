@@ -23,6 +23,14 @@ VIBE_USAGE_API_URL = "https://vibefriends.com/api/usage"
 
 CODE_LINES_SCHEMA_VERSION = 2
 
+LANGUAGE_ALIASES: dict[str, str] = {
+    "Batch": "Shell",
+}
+EXCLUDED_LANGUAGES: frozenset[str] = frozenset({
+    "HTML",
+    "CSS",
+})
+
 DEMO_LANGUAGE_TOTALS: dict[str, list[int]] = {
     "Python": [48210, 19420],
     "TypeScript": [36540, 14110],
@@ -73,12 +81,9 @@ EXTENSION_TO_LANGUAGE: dict[str, str] = {
     ".zsh": "Shell",
     ".ps1": "PowerShell",
     ".psm1": "PowerShell",
-    ".bat": "Batch",
-    ".cmd": "Batch",
+    ".bat": "Shell",
+    ".cmd": "Shell",
     ".sql": "SQL",
-    ".html": "HTML",
-    ".htm": "HTML",
-    ".css": "CSS",
     ".scss": "SCSS",
     ".sass": "SCSS",
     ".less": "Less",
@@ -134,10 +139,7 @@ LANGUAGE_COLORS: dict[str, str] = {
     "Lua": "#000080",
     "Shell": "#89E051",
     "PowerShell": "#012456",
-    "Batch": "#C1F12E",
     "SQL": "#E38C00",
-    "HTML": "#E34C26",
-    "CSS": "#663399",
     "SCSS": "#C6538C",
     "Less": "#1D365D",
     "Vue": "#41B883",

@@ -148,8 +148,8 @@ def build_vibe_usage_svg(
     tz_name: str = TIMEZONE_NAME,
 ) -> str:
     t = THEMES[theme_name]
-    top_offset = 42.0
-    width, height = 840, 200
+    top_offset = 30.0
+    width, height = 840, 176
 
     daily: dict[str, dict[str, Any]] = vibe_data.get("daily") or {}
     grid_start, today = get_rolling_year_bounds(tz_name)
@@ -172,7 +172,7 @@ def build_vibe_usage_svg(
         ],
         theme_name,
         x=2.0,
-        y=22.0,
+        y=19.0,
     )
 
     thresholds = _compute_level_thresholds(list(day_values.values()))
@@ -180,11 +180,11 @@ def build_vibe_usage_svg(
     # Grid geometry: weekday labels on left + 53 week columns x 7 rows (Sun=0..Sat=6).
     total_cols = 53
     pitch_x = 15.1
-    pitch_y = 15.0
-    radius = 5.2
+    pitch_y = 14.0
+    radius = 5.0
     grid_width = (total_cols - 1) * pitch_x
     grid_x0 = 40.0
-    grid_y0 = 34.0 + top_offset
+    grid_y0 = 28.0 + top_offset
 
     weekday_labels = [
         f'<text x="2" y="{grid_y0 + row * pitch_y + 4:.2f}" text-anchor="start" '
@@ -204,7 +204,7 @@ def build_vibe_usage_svg(
         raw_months.pop(0)
 
     month_labels = [
-        f'<text x="{grid_x0 + col * pitch_x - radius:.2f}" y="{18.0 + top_offset:.2f}" text-anchor="start" '
+        f'<text x="{grid_x0 + col * pitch_x - radius:.2f}" y="{15.0 + top_offset:.2f}" text-anchor="start" '
         f'font-family="{FONT_SANS}" font-size="11.5" font-weight="500" '
         f'fill="{t["muted"]}">{label}</text>'
         for col, label in raw_months
@@ -226,7 +226,7 @@ def build_vibe_usage_svg(
         )
         cursor += timedelta(days=1)
 
-    legend_y = 146.0 + top_offset
+    legend_y = 133.0 + top_offset
     legend_step = 13.8
     legend_r = 4.6
     right_edge = grid_x0 + grid_width + radius

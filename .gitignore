@@ -4,4 +4,4 @@ __pycache__/
 .env
 .tmp_repos/
 *.log
-uv.lock
+*.lock

@@ -16,7 +16,9 @@ from .config import (
     AUTHOR_PATTERNS,
     CODE_LINES_CACHE_PATH,
     CODE_LINES_SCHEMA_VERSION,
+    EXCLUDED_LANGUAGES,
     INCREMENTAL_DAYS,
+    LANGUAGE_ALIASES,
     TIMEZONE_NAME,
     classify_file,
 )
@@ -312,11 +314,14 @@ def _aggregate_totals(repos_cache: dict[str, Any]) -> tuple[dict[str, list[int]]
                 repo_fps.append(fp)
             unique_commits += 1
             for lang, counts in langs.items():
-                if lang not in totals:
-                    totals[lang] = [int(counts[0]), int(counts[1])]
+                canonical = LANGUAGE_ALIASES.get(lang, lang)
+                if canonical in EXCLUDED_LANGUAGES:
+                    continue
+                if canonical not in totals:
+                    totals[canonical] = [int(counts[0]), int(counts[1])]
                 else:
-                    totals[lang][0] += int(counts[0])
-                    totals[lang][1] += int(counts[1])
+                    totals[canonical][0] += int(counts[0])
+                    totals[canonical][1] += int(counts[1])
         other_repo_fps.update(repo_fps)
 
     sorted_totals = dict(sorted(totals.items(), key=lambda item: (-item[1][0], item[0])))

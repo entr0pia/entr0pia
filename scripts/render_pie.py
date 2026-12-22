@@ -9,10 +9,26 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from .config import LANGUAGE_COLORS
+from .config import EXCLUDED_LANGUAGES, LANGUAGE_ALIASES, LANGUAGE_COLORS
 from .render_svg import THEMES, build_inline_summary_svg, format_compact
 
-TOP_N_LANGUAGES = 8
+TOP_N_LANGUAGES = 7
+
+
+def _normalize_totals(totals: dict[str, list[int]]) -> dict[str, list[int]]:
+    normalized: dict[str, list[int]] = {}
+    for lang, counts in totals.items():
+        canonical = LANGUAGE_ALIASES.get(lang, lang)
+        if canonical in EXCLUDED_LANGUAGES:
+            continue
+        added = int(counts[0]) if isinstance(counts, (list, tuple)) else int(counts)
+        deleted = int(counts[1]) if isinstance(counts, (list, tuple)) and len(counts) > 1 else 0
+        if canonical not in normalized:
+            normalized[canonical] = [added, deleted]
+        else:
+            normalized[canonical][0] += added
+            normalized[canonical][1] += deleted
+    return normalized
 
 
 def _prepare_slices(totals: dict[str, list[int]]) -> tuple[list[tuple[str, int, str]], int]:
@@ -41,95 +57,105 @@ def _render_single_theme(
     out_path: Path,
 ) -> None:
     t = THEMES[theme_name]
-    slices, total_lines = _prepare_slices(totals)
+    normalized = _normalize_totals(totals)
+    slices, total_lines = _prepare_slices(normalized)
     values = [item[1] for item in slices]
     colors = [item[2] for item in slices]
 
     plt.rcParams["svg.fonttype"] = "none"
     plt.rcParams["font.family"] = "DejaVu Sans"
 
-    fig_w, fig_h = 8.4, 2.95
+    fig_w, fig_h = 8.4, 1.72
     fig = plt.figure(figsize=(fig_w, fig_h), dpi=100, facecolor="none")
 
     bg_ax = fig.add_axes([0.0, 0.0, 1.0, 1.0], frameon=False)
     bg_ax.set_xlim(0, 840)
-    bg_ax.set_ylim(0, 295)
+    bg_ax.set_ylim(0, 172)
     bg_ax.axis("off")
 
     mono_props = {"family": "DejaVu Sans Mono"}
 
-    pie_ax = fig.add_axes([0.03, 0.04, 0.34, 0.92], frameon=False)
+    pie_ax = fig.add_axes([0.01, 0.04, 0.24, 0.92], frameon=False)
     pie_ax.pie(
         values,
         colors=colors,
         startangle=90,
         counterclock=False,
         radius=1.0,
-        wedgeprops={"width": 0.36, "edgecolor": t["page_bg"], "linewidth": 2.2},
+        wedgeprops={"width": 0.36, "edgecolor": t["page_bg"], "linewidth": 2.0},
     )
     pie_ax.set_aspect("equal")
 
     center_value = format_compact(total_lines) if total_lines > 0 else "0"
     pie_ax.text(
         0,
-        0.07,
+        0.08,
         center_value,
         ha="center",
         va="center",
-        fontsize=16.0,
+        fontsize=13.0,
         fontweight="bold",
         color=t["title"],
         **mono_props,
     )
     pie_ax.text(
         0,
-        -0.17,
+        -0.19,
         "lines",
         ha="center",
         va="center",
-        fontsize=8.8,
+        fontsize=7.8,
         color=t["muted"],
     )
 
-    n_rows = len(slices)
-    top_y = 258.0
-    bottom_y = 37.0
-    step = (top_y - bottom_y) / max(1, n_rows - 1) if n_rows > 1 else 0.0
-    if n_rows <= 5:
+    # Compact two-column legend (up to 4 rows x 2 columns).
+    n_items = len(slices)
+    rows_per_col = max(1, (n_items + 1) // 2)
+    top_y = 134.0
+    bottom_y = 38.0
+    step = (top_y - bottom_y) / max(1, rows_per_col - 1) if rows_per_col > 1 else 0.0
+    if rows_per_col <= 2:
         step = min(step, 34.0)
-        start_y = 147.5 + step * (n_rows - 1) / 2.0
+        start_y = 86.0 + step * (rows_per_col - 1) / 2.0
     else:
         start_y = top_y
 
+    col_layouts = [
+        (256, 274, 456, 524),  # (dot_x, lang_x, lines_x, pct_x)
+        (564, 582, 764, 832),
+    ]
     for idx, (lang, val, color) in enumerate(slices):
-        y = start_y - idx * step
+        col_idx = 0 if idx < rows_per_col else 1
+        row_idx = idx if col_idx == 0 else idx - rows_per_col
+        dot_x, lang_x, lines_x, pct_x = col_layouts[col_idx]
+        y = start_y - row_idx * step
         pct = (val / total_lines * 100.0) if total_lines > 0 else 0.0
-        bg_ax.scatter([392], [y], s=70, color=color, edgecolors="none", zorder=3)
+        bg_ax.scatter([dot_x], [y], s=58, color=color, edgecolors="none", zorder=3)
         bg_ax.text(
-            412,
+            lang_x,
             y,
             lang,
-            fontsize=10.2,
+            fontsize=9.6,
             fontweight="bold",
             color=t["text"],
             va="center",
             ha="left",
         )
         bg_ax.text(
-            728,
+            lines_x,
             y,
             f"{val:,}" if total_lines > 0 else "-",
-            fontsize=9.8,
+            fontsize=9.2,
             color=t["muted"],
             va="center",
             ha="right",
             **mono_props,
         )
         bg_ax.text(
-            822,
+            pct_x,
             y,
             f"{pct:.1f}%" if total_lines > 0 else "-",
-            fontsize=9.8,
+            fontsize=9.2,
             fontweight="bold",
             color=t["text"],
             va="center",
@@ -139,8 +165,8 @@ def _render_single_theme(
 
     total_added = 0
     lang_count = 0
-    for counts in totals.values():
-        added = int(counts[0]) if isinstance(counts, (list, tuple)) else int(counts)
+    for counts in normalized.values():
+        added = int(counts[0])
         if added > 0:
             total_added += added
             lang_count += 1
@@ -159,7 +185,7 @@ def _render_single_theme(
     vb_w = float(vb_match.group(1))
     vb_h = float(vb_match.group(2))
     out_w = 840
-    top_offset = 38
+    top_offset = 30
     scale = out_w / vb_w
     out_h = round(vb_h * scale) + top_offset
 
@@ -170,7 +196,7 @@ def _render_single_theme(
         ],
         theme_name,
         x=2.0,
-        y=22.0,
+        y=19.0,
     )
     defs_block = defs_match.group(1) if defs_match else ""
     wrapped_svg = (
