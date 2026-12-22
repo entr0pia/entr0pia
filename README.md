@@ -13,9 +13,6 @@
 ## Code Lines by Language
 
 <!-- CODE_LINES_SUMMARY:START -->
-<p><kbd>Added</kbd>&nbsp;&nbsp;<b>64,925</b> lines&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Languages</kbd>&nbsp;&nbsp;<b>14</b></p>
-<!-- CODE_LINES_SUMMARY:END -->
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
@@ -23,13 +20,11 @@
     <img alt="Code Lines by Language" src="./assets/languages-light.svg" width="100%" />
   </picture>
 </p>
+<!-- CODE_LINES_SUMMARY:END -->
 
 ## Token Usage
 
 <!-- VIBE_SUMMARY:START -->
-<p><kbd>Total</kbd>&nbsp;&nbsp;<b>4.66B</b> tokens&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Active Days</kbd>&nbsp;&nbsp;<b>181</b>&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Daily Avg</kbd>&nbsp;&nbsp;<b>25.7M</b></p>
-<!-- VIBE_SUMMARY:END -->
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/vibe-usage-dark.svg" />
@@ -37,3 +32,4 @@
     <img alt="Vibe Usage" src="./assets/vibe-usage-light.svg" width="100%" />
   </picture>
 </p>
+<!-- VIBE_SUMMARY:END -->

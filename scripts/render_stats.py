@@ -4,12 +4,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 
-from .render_svg import FONT_SANS, THEMES
-
-DIVIDER_COLORS: dict[str, str] = {
-    "light": "#D1D9E0",
-    "dark": "#30363D",
-}
+from .render_svg import DIVIDER_COLORS, FONT_SANS, THEMES
 
 # Standard 16x16 GitHub Octicon paths (single-color, minimal linework).
 ICON_PATHS: dict[str, tuple[str, ...]] = {

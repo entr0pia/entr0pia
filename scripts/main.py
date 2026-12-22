@@ -26,7 +26,7 @@ from .github_stats import (
 )
 from .render_pie import render_language_pie_svgs
 from .render_stats import render_github_stats_svgs
-from .render_svg import format_compact, get_rolling_year_bounds, render_vibe_usage_svgs
+from .render_svg import render_vibe_usage_svgs
 from .vibe_usage import update_vibe_usage_cache
 
 README_PATH = REPO_ROOT / "README.md"
@@ -67,59 +67,44 @@ def _replace_section(content: str, marker: str, body: str) -> str:
     return pattern.sub(rf"\1\n{body}\n\3", content, count=1)
 
 
+def _picture_block(alt: str, light_src: str, dark_src: str) -> str:
+    return (
+        '<p align="center">\n'
+        "  <picture>\n"
+        f'    <source media="(prefers-color-scheme: dark)" srcset="{dark_src}" />\n'
+        f'    <source media="(prefers-color-scheme: light)" srcset="{light_src}" />\n'
+        f'    <img alt="{alt}" src="{light_src}" width="100%" />\n'
+        "  </picture>\n"
+        "</p>"
+    )
+
+
 def update_readme(
     stats_dict: dict[str, Any],
     language_totals: dict[str, list[int]],
     vibe_data: dict[str, Any],
     readme_path: Path = README_PATH,
 ) -> None:
-    stats_block = (
-        '<p align="center">\n'
-        "  <picture>\n"
-        '    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />\n'
-        '    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />\n'
-        '    <img alt="GitHub Stats" src="./assets/github-stats-light.svg" width="100%" />\n'
-        "  </picture>\n"
-        "</p>"
+    stats_block = _picture_block(
+        "GitHub Stats",
+        "./assets/github-stats-light.svg",
+        "./assets/github-stats-dark.svg",
     )
-
-    total_added = 0
-    lang_count = 0
-    for counts in language_totals.values():
-        added = int(counts[0]) if isinstance(counts, (list, tuple)) else int(counts)
-        if added > 0:
-            total_added += added
-            lang_count += 1
-
-    code_summary = (
-        f"<p><kbd>Added</kbd>&nbsp;&nbsp;<b>{total_added:,}</b> lines"
-        f"&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Languages</kbd>&nbsp;&nbsp;<b>{lang_count}</b></p>"
+    code_block = _picture_block(
+        "Code Lines by Language",
+        "./assets/languages-light.svg",
+        "./assets/languages-dark.svg",
     )
-
-    grid_start, today = get_rolling_year_bounds(TIMEZONE_NAME)
-    start_str = grid_start.isoformat()
-    today_str = today.isoformat()
-    daily = vibe_data.get("daily") or {}
-    total_tokens = 0
-    active_days = 0
-    for date_str, entry in daily.items():
-        if not (start_str <= date_str <= today_str):
-            continue
-        val = int(entry.get("all_tokens", 0) or 0)
-        total_tokens += val
-        if val > 0:
-            active_days += 1
-    daily_avg = round(total_tokens / active_days) if active_days > 0 else 0
-    vibe_summary = (
-        f"<p><kbd>Total</kbd>&nbsp;&nbsp;<b>{format_compact(total_tokens)}</b> tokens"
-        f"&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Active Days</kbd>&nbsp;&nbsp;<b>{active_days}</b>"
-        f"&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Daily Avg</kbd>&nbsp;&nbsp;<b>{format_compact(daily_avg)}</b></p>"
+    vibe_block = _picture_block(
+        "Vibe Usage",
+        "./assets/vibe-usage-light.svg",
+        "./assets/vibe-usage-dark.svg",
     )
 
     content = readme_path.read_text(encoding="utf-8")
     content = _replace_section(content, "GITHUB_STATS", stats_block)
-    content = _replace_section(content, "CODE_LINES_SUMMARY", code_summary)
-    content = _replace_section(content, "VIBE_SUMMARY", vibe_summary)
+    content = _replace_section(content, "CODE_LINES_SUMMARY", code_block)
+    content = _replace_section(content, "VIBE_SUMMARY", vibe_block)
     readme_path.write_text(content, encoding="utf-8")
     print(f"[readme] updated {readme_path}")
 

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import math
 from datetime import date, datetime, timedelta
+from html import escape
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -43,12 +44,54 @@ THEMES: dict[str, dict[str, Any]] = {
     },
 }
 
+DIVIDER_COLORS: dict[str, str] = {
+    "light": "#D1D9E0",
+    "dark": "#30363D",
+}
+
 MONTH_ABBRS = (
     "Jan", "Feb", "Mar", "Apr", "May", "Jun",
     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
 )
 
 FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+
+
+def build_inline_summary_svg(
+    items: list[tuple[str, str, str]],
+    theme_name: str,
+    x: float = 2.0,
+    y: float = 22.0,
+) -> str:
+    """Build a single-line inline metric strip using flowing tspans."""
+    t = THEMES[theme_name]
+    divider = DIVIDER_COLORS[theme_name]
+    spans: list[str] = []
+    for idx, (label, value, unit) in enumerate(items):
+        if idx > 0:
+            spans.append(
+                f'<tspan dx="14" fill="{divider}" font-size="13" font-weight="300">|</tspan>'
+            )
+            label_dx = ' dx="14"'
+        else:
+            label_dx = ""
+        spans.append(
+            f'<tspan{label_dx} fill="{t["muted"]}" font-size="11" '
+            f'font-weight="600" letter-spacing="0.9">{escape(label)}</tspan>'
+        )
+        spans.append(
+            f'<tspan dx="7" fill="{t["title"]}" font-size="16" '
+            f'font-weight="700" letter-spacing="-0.2">{escape(value)}</tspan>'
+        )
+        if unit:
+            spans.append(
+                f'<tspan dx="4" fill="{t["muted"]}" font-size="12.5" '
+                f'font-weight="400">{escape(unit)}</tspan>'
+            )
+    return (
+        f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="start" '
+        f'font-family="{FONT_SANS}">' + "".join(spans) + "</text>"
+    )
 
 
 def format_compact(value: int) -> str:
@@ -105,7 +148,8 @@ def build_vibe_usage_svg(
     tz_name: str = TIMEZONE_NAME,
 ) -> str:
     t = THEMES[theme_name]
-    width, height = 840, 158
+    top_offset = 42.0
+    width, height = 840, 200
 
     daily: dict[str, dict[str, Any]] = vibe_data.get("daily") or {}
     grid_start, today = get_rolling_year_bounds(tz_name)
@@ -117,6 +161,20 @@ def build_vibe_usage_svg(
         if start_str <= date_str <= today_str:
             day_values[date_str] = int(entry.get("all_tokens", 0) or 0)
 
+    total_tokens = sum(day_values.values())
+    active_days = sum(1 for val in day_values.values() if val > 0)
+    daily_avg = round(total_tokens / active_days) if active_days > 0 else 0
+    summary_svg = build_inline_summary_svg(
+        [
+            ("TOTAL", format_compact(total_tokens), "tokens"),
+            ("ACTIVE DAYS", str(active_days), ""),
+            ("DAILY AVG", format_compact(daily_avg), ""),
+        ],
+        theme_name,
+        x=2.0,
+        y=22.0,
+    )
+
     thresholds = _compute_level_thresholds(list(day_values.values()))
 
     # Grid geometry: weekday labels on left + 53 week columns x 7 rows (Sun=0..Sat=6).
@@ -126,7 +184,7 @@ def build_vibe_usage_svg(
     radius = 5.2
     grid_width = (total_cols - 1) * pitch_x
     grid_x0 = 40.0
-    grid_y0 = 34.0
+    grid_y0 = 34.0 + top_offset
 
     weekday_labels = [
         f'<text x="2" y="{grid_y0 + row * pitch_y + 4:.2f}" text-anchor="start" '
@@ -146,7 +204,7 @@ def build_vibe_usage_svg(
         raw_months.pop(0)
 
     month_labels = [
-        f'<text x="{grid_x0 + col * pitch_x - radius:.2f}" y="18" text-anchor="start" '
+        f'<text x="{grid_x0 + col * pitch_x - radius:.2f}" y="{18.0 + top_offset:.2f}" text-anchor="start" '
         f'font-family="{FONT_SANS}" font-size="11.5" font-weight="500" '
         f'fill="{t["muted"]}">{label}</text>'
         for col, label in raw_months
@@ -168,12 +226,12 @@ def build_vibe_usage_svg(
         )
         cursor += timedelta(days=1)
 
-    legend_y = 146.0
+    legend_y = 146.0 + top_offset
     legend_step = 13.8
     legend_r = 4.6
     right_edge = grid_x0 + grid_width + radius
     more_x = right_edge
-    dots_end_x = more_x - 36.0
+    dots_end_x = more_x - 42.0
     dots_start_x = dots_end_x - (len(t["dot_levels"]) - 1) * legend_step
     less_x = dots_start_x - 10.0
 
@@ -194,6 +252,8 @@ def build_vibe_usage_svg(
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-label="Vibe Usage Heatmap">\n'
+        + summary_svg
+        + "\n"
         + "\n".join(month_labels)
         + "\n"
         + "\n".join(weekday_labels)

@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import io
+import re
 from pathlib import Path
 
 import matplotlib
@@ -8,7 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from .config import LANGUAGE_COLORS
-from .render_svg import THEMES, format_compact
+from .render_svg import THEMES, build_inline_summary_svg, format_compact
 
 TOP_N_LANGUAGES = 8
 
@@ -135,9 +137,57 @@ def _render_single_theme(
             **mono_props,
         )
 
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(out_path, format="svg", transparent=True, pad_inches=0)
+    total_added = 0
+    lang_count = 0
+    for counts in totals.values():
+        added = int(counts[0]) if isinstance(counts, (list, tuple)) else int(counts)
+        if added > 0:
+            total_added += added
+            lang_count += 1
+
+    buf = io.StringIO()
+    fig.savefig(buf, format="svg", transparent=True, pad_inches=0)
     plt.close(fig)
+
+    raw_svg = buf.getvalue()
+    vb_match = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', raw_svg)
+    defs_match = re.search(r"(<defs>.*?</defs>)", raw_svg, re.DOTALL)
+    body_match = re.search(r"(<g id=\"figure_1\">.*)</svg>", raw_svg, re.DOTALL)
+    if not (vb_match and body_match):
+        raise RuntimeError("Failed to wrap matplotlib SVG output with summary header.")
+
+    vb_w = float(vb_match.group(1))
+    vb_h = float(vb_match.group(2))
+    out_w = 840
+    top_offset = 38
+    scale = out_w / vb_w
+    out_h = round(vb_h * scale) + top_offset
+
+    summary_svg = build_inline_summary_svg(
+        [
+            ("ADDED", f"{total_added:,}", "lines"),
+            ("LANGUAGES", str(lang_count), ""),
+        ],
+        theme_name,
+        x=2.0,
+        y=22.0,
+    )
+    defs_block = defs_match.group(1) if defs_match else ""
+    wrapped_svg = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" '
+        f'xmlns:xlink="http://www.w3.org/1999/xlink" '
+        f'width="{out_w}" height="{out_h}" viewBox="0 0 {out_w} {out_h}" '
+        f'role="img" aria-label="Code Lines by Language">\n'
+        f"{defs_block}\n"
+        f"{summary_svg}\n"
+        f'<g transform="translate(0, {top_offset}) scale({scale:.6f})">\n'
+        f"{body_match.group(1)}\n"
+        f"</g>\n"
+        f"</svg>\n"
+    )
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(wrapped_svg, encoding="utf-8")
 
 
 def render_language_pie_svgs(totals: dict[str, list[int]], assets_dir: Path) -> list[Path]:
