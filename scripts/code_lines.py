@@ -3,6 +3,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
 import subprocess
 import tempfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -45,26 +46,40 @@ def _build_auth_header(token: str) -> str:
     return f"AUTHORIZATION: basic {encoded}"
 
 
+def _build_git_env(token: str | None) -> dict[str, str]:
+    """Pass Git auth via GIT_CONFIG_* env vars so tokens never appear in argv/logs."""
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    configs = [("credential.helper", "")]
+    if token:
+        configs.append(("http.https://github.com/.extraHeader", _build_auth_header(token)))
+    env["GIT_CONFIG_COUNT"] = str(len(configs))
+    for idx, (key, value) in enumerate(configs):
+        env[f"GIT_CONFIG_KEY_{idx}"] = key
+        env[f"GIT_CONFIG_VALUE_{idx}"] = value
+    return env
+
+
 def clone_bare_blobless(
     repo_url: str,
     dest_dir: Path,
     token: str | None = None,
     timeout: int = 120,
 ) -> None:
-    cmd = ["git", "-c", "credential.helper="]
-    if token:
-        header = _build_auth_header(token)
-        cmd.extend(["-c", f"http.https://github.com/.extraHeader={header}"])
-    cmd.extend(["clone", "--bare", "--filter=blob:none", "--quiet", repo_url, str(dest_dir)])
+    cmd = ["git", "clone", "--bare", "--filter=blob:none", "--quiet", repo_url, str(dest_dir)]
 
-    result = subprocess.run(
-        cmd,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=timeout,
-    )
+    try:
+        result = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=_build_git_env(token),
+            timeout=timeout,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError(f"git clone timed out after {timeout}s") from exc
     if result.returncode != 0:
         raise RuntimeError(f"git clone failed with exit code {result.returncode}")
 
@@ -75,6 +90,7 @@ def scan_git_dir(
     tz_name: str,
     since_ts: int | None = None,
     min_date: str | None = None,
+    token: str | None = None,
     timeout: int = 180,
 ) -> dict[str, dict[str, Any]]:
     """Run git log --numstat on a git/bare repo and return per-commit language stats."""
@@ -93,14 +109,18 @@ def scan_git_dir(
         cmd.append(f"--author={pattern}")
     cmd.extend(["--numstat", "--pretty=tformat:COMMIT\t%H\t%at\t%ct"])
 
-    result = subprocess.run(
-        cmd,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=timeout,
-    )
+    try:
+        result = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=_build_git_env(token),
+            timeout=timeout,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError(f"git log timed out after {timeout}s") from exc
     if result.returncode != 0:
         stderr = (result.stderr or "").strip()
         if "does not have any commits yet" in stderr.lower():
@@ -283,7 +303,10 @@ def _process_single_repo(
         )
     else:
         url = f"https://github.com/{repo.full_name}.git"
-        with tempfile.TemporaryDirectory(prefix="entr0pia_stats_") as tmp:
+        with tempfile.TemporaryDirectory(
+            prefix="entr0pia_stats_",
+            ignore_cleanup_errors=True,
+        ) as tmp:
             bare_dir = Path(tmp) / "repo.git"
             clone_bare_blobless(url, bare_dir, token=token)
             fresh_commits = scan_git_dir(
@@ -292,6 +315,7 @@ def _process_single_repo(
                 tz_name=tz_name,
                 since_ts=since_ts if is_incremental else None,
                 min_date=window_start_str if is_incremental else None,
+                token=token,
             )
 
     if is_incremental and existing_entry is not None:
