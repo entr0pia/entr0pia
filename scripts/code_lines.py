@@ -50,7 +50,10 @@ def _build_git_env(token: str | None) -> dict[str, str]:
     """Pass Git auth via GIT_CONFIG_* env vars so tokens never appear in argv/logs."""
     env = os.environ.copy()
     env["GIT_TERMINAL_PROMPT"] = "0"
-    configs = [("credential.helper", "")]
+    configs = [
+        ("credential.helper", ""),
+        ("core.quotepath", "false"),
+    ]
     if token:
         configs.append(("http.https://github.com/.extraHeader", _build_auth_header(token)))
     env["GIT_CONFIG_COUNT"] = str(len(configs))
@@ -60,6 +63,51 @@ def _build_git_env(token: str | None) -> dict[str, str]:
     return env
 
 
+def _run_git_text(
+    cmd: list[str],
+    env: dict[str, str],
+    timeout: int,
+    label: str,
+    stdin_text: str | None = None,
+) -> subprocess.CompletedProcess[str]:
+    try:
+        return subprocess.run(
+            cmd,
+            input=stdin_text,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=env,
+            timeout=timeout,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError(f"{label} timed out after {timeout}s") from exc
+
+
+def _accumulate_numstat_line(line: str, langs_map: dict[str, list[int]]) -> None:
+    parts = line.split("\t", 2)
+    if len(parts) != 3:
+        return
+    added_str, deleted_str, raw_path = parts
+    if added_str == "-" or deleted_str == "-":
+        return
+    lang = classify_file(raw_path)
+    if not lang:
+        return
+    try:
+        added = int(added_str)
+        deleted = int(deleted_str)
+    except ValueError:
+        return
+    bucket = langs_map.get(lang)
+    if bucket is None:
+        langs_map[lang] = [added, deleted]
+    else:
+        bucket[0] += added
+        bucket[1] += deleted
+
+
 def clone_bare_blobless(
     repo_url: str,
     dest_dir: Path,
@@ -67,19 +115,7 @@ def clone_bare_blobless(
     timeout: int = 120,
 ) -> None:
     cmd = ["git", "clone", "--bare", "--filter=blob:none", "--quiet", repo_url, str(dest_dir)]
-
-    try:
-        result = subprocess.run(
-            cmd,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            env=_build_git_env(token),
-            timeout=timeout,
-        )
-    except subprocess.TimeoutExpired as exc:
-        raise RuntimeError(f"git clone timed out after {timeout}s") from exc
+    result = _run_git_text(cmd, env=_build_git_env(token), timeout=timeout, label="git clone")
     if result.returncode != 0:
         raise RuntimeError(f"git clone failed with exit code {result.returncode}")
 
@@ -93,59 +129,51 @@ def scan_git_dir(
     token: str | None = None,
     timeout: int = 180,
 ) -> dict[str, dict[str, Any]]:
-    """Run git log --numstat on a git/bare repo and return per-commit language stats."""
-    cmd = [
+    """Two-pass scan: filter code paths via --name-only, then fetch numstat only for matches."""
+    env = _build_git_env(token)
+    list_cmd = [
         "git",
         "--git-dir",
         str(git_dir),
         "log",
         "--all",
+        "--root",
         "--no-merges",
         "--regexp-ignore-case",
     ]
     if since_ts is not None:
-        cmd.append(f"--since=@{since_ts}")
+        list_cmd.append(f"--since=@{since_ts}")
     for pattern in author_patterns:
-        cmd.append(f"--author={pattern}")
-    cmd.extend(["--numstat", "--pretty=tformat:COMMIT\t%H\t%at\t%ct"])
+        list_cmd.append(f"--author={pattern}")
+    list_cmd.extend(["--name-only", "--pretty=tformat:COMMIT\t%H\t%at\t%ct"])
 
-    try:
-        result = subprocess.run(
-            cmd,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            env=_build_git_env(token),
-            timeout=timeout,
-        )
-    except subprocess.TimeoutExpired as exc:
-        raise RuntimeError(f"git log timed out after {timeout}s") from exc
-    if result.returncode != 0:
-        stderr = (result.stderr or "").strip()
+    list_res = _run_git_text(list_cmd, env=env, timeout=timeout, label="git log")
+    if list_res.returncode != 0:
+        stderr = (list_res.stderr or "").strip()
         if "does not have any commits yet" in stderr.lower():
             return {}
-        raise RuntimeError(f"git log failed with exit code {result.returncode}: {stderr[:200]}")
+        raise RuntimeError(f"git log failed with exit code {list_res.returncode}: {stderr[:200]}")
 
     tz = ZoneInfo(tz_name)
-    commits: dict[str, dict[str, Any]] = {}
     seen_shas: set[str] = set()
-    current_cid: str | None = None
+    # sha -> (cid, commit_date, at_ts, all_paths, matched_paths)
+    candidates: dict[str, tuple[str, str, int, list[str], list[str]]] = {}
+    current_sha: str | None = None
     skip_commit = False
 
-    for line in result.stdout.splitlines():
+    for line in list_res.stdout.splitlines():
         if not line:
             continue
         if line.startswith("COMMIT\t"):
             parts = line.split("\t")
             if len(parts) < 4:
                 skip_commit = True
-                current_cid = None
+                current_sha = None
                 continue
             sha, at_str, ct_str = parts[1], parts[2], parts[3]
             if sha in seen_shas:
                 skip_commit = True
-                current_cid = None
+                current_sha = None
                 continue
             seen_shas.add(sha)
             try:
@@ -153,48 +181,103 @@ def scan_git_dir(
                 commit_date = datetime.fromtimestamp(int(ct_str), tz=tz).strftime("%Y-%m-%d")
             except ValueError:
                 skip_commit = True
-                current_cid = None
+                current_sha = None
                 continue
             if min_date and commit_date < min_date:
                 skip_commit = True
-                current_cid = None
+                current_sha = None
             else:
                 skip_commit = False
-                current_cid = hashlib.sha256(sha.encode("utf-8")).hexdigest()[:16]
-                commits[current_cid] = {"date": commit_date, "at": at_ts, "langs": {}}
+                current_sha = sha
+                cid = hashlib.sha256(sha.encode("utf-8")).hexdigest()[:16]
+                candidates[sha] = (cid, commit_date, at_ts, [], [])
             continue
 
-        if skip_commit or current_cid is None:
+        if skip_commit or current_sha is None:
             continue
+        _, _, _, all_paths, matched_paths = candidates[current_sha]
+        all_paths.append(line)
+        if classify_file(line) is not None:
+            matched_paths.append(line)
 
-        parts = line.split("\t", 2)
-        if len(parts) != 3:
+    commits: dict[str, dict[str, Any]] = {}
+    sha_to_langs: dict[str, dict[str, list[int]]] = {}
+    pure_shas: list[str] = []
+    mixed_commits: list[tuple[str, list[str]]] = []
+
+    for sha, (cid, commit_date, at_ts, all_paths, matched_paths) in candidates.items():
+        if not matched_paths:
             continue
-        added_str, deleted_str, raw_path = parts
-        if added_str == "-" or deleted_str == "-":
-            continue
-        lang = classify_file(raw_path)
-        if not lang:
-            continue
-        try:
-            added = int(added_str)
-            deleted = int(deleted_str)
-        except ValueError:
-            continue
-        langs_map = commits[current_cid]["langs"]
-        bucket = langs_map.get(lang)
-        if bucket is None:
-            langs_map[lang] = [added, deleted]
+        langs_map: dict[str, list[int]] = {}
+        commits[cid] = {"date": commit_date, "at": at_ts, "langs": langs_map}
+        sha_to_langs[sha] = langs_map
+        if len(matched_paths) == len(all_paths):
+            pure_shas.append(sha)
         else:
-            bucket[0] += added
-            bucket[1] += deleted
+            mixed_commits.append((sha, matched_paths))
 
-    # Drop commits touching only ignored files to keep the cache compact.
-    filtered = {
-        cid: info
-        for cid, info in commits.items()
-        if info["langs"]
-    }
+    if pure_shas:
+        dt_cmd = [
+            "git",
+            "--git-dir",
+            str(git_dir),
+            "diff-tree",
+            "--no-commit-id",
+            "--numstat",
+            "-r",
+            "--root",
+            "--pretty=tformat:COMMIT\t%H",
+            "--stdin",
+        ]
+        dt_res = _run_git_text(
+            dt_cmd,
+            env=env,
+            timeout=timeout,
+            label="git diff-tree",
+            stdin_text="\n".join(pure_shas) + "\n",
+        )
+        if dt_res.returncode != 0:
+            stderr = (dt_res.stderr or "").strip()
+            raise RuntimeError(f"git diff-tree failed with exit code {dt_res.returncode}: {stderr[:200]}")
+        cur_langs: dict[str, list[int]] | None = None
+        for line in dt_res.stdout.splitlines():
+            if not line:
+                continue
+            if line.startswith("COMMIT\t"):
+                cur_langs = sha_to_langs.get(line.split("\t", 1)[1])
+                continue
+            if cur_langs is not None:
+                _accumulate_numstat_line(line, cur_langs)
+
+    chunk_size = 64
+    for sha, paths in mixed_commits:
+        langs_map = sha_to_langs[sha]
+        for start in range(0, len(paths), chunk_size):
+            chunk = paths[start : start + chunk_size]
+            dt_cmd = [
+                "git",
+                "--git-dir",
+                str(git_dir),
+                "diff-tree",
+                "--no-commit-id",
+                "--numstat",
+                "-r",
+                "--root",
+                sha,
+                "--",
+                *[f":(literal){p}" for p in chunk],
+            ]
+            dt_res = _run_git_text(dt_cmd, env=env, timeout=timeout, label="git diff-tree")
+            if dt_res.returncode != 0:
+                stderr = (dt_res.stderr or "").strip()
+                raise RuntimeError(
+                    f"git diff-tree failed with exit code {dt_res.returncode}: {stderr[:200]}"
+                )
+            for line in dt_res.stdout.splitlines():
+                if line:
+                    _accumulate_numstat_line(line, langs_map)
+
+    filtered = {cid: info for cid, info in commits.items() if info["langs"]}
     return dict(sorted(filtered.items(), key=lambda item: (item[1]["date"], item[0])))
 
 
