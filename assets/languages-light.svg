@@ -26,7 +26,7 @@ C 278.497479 24.466441 278.0567 25.530576 278.0567 26.64
 C 278.0567 27.749424 278.497479 28.813559 279.28196 29.59804 
 C 280.066441 30.382521 281.130576 30.8233 282.24 30.8233 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #3572a5"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #3572a5"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="29.290008" transform="rotate(-0 296.64 29.290008)">Python</text>
@@ -48,7 +48,7 @@ C 278.497479 44.356441 278.0567 45.420576 278.0567 46.53
 C 278.0567 47.639424 278.497479 48.703559 279.28196 49.48804 
 C 280.066441 50.272521 281.130576 50.7133 282.24 50.7133 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #a97bff"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #a97bff"/>
    </g>
    <g id="text_4">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="49.180008" transform="rotate(-0 296.64 49.180008)">Kotlin</text>
@@ -70,7 +70,7 @@ C 278.497479 64.246441 278.0567 65.310576 278.0567 66.42
 C 278.0567 67.529424 278.497479 68.593559 279.28196 69.37804 
 C 280.066441 70.162521 281.130576 70.6033 282.24 70.6033 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #f1e05a"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #f1e05a"/>
    </g>
    <g id="text_7">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="69.070008" transform="rotate(-0 296.64 69.070008)">JavaScript</text>
@@ -92,7 +92,7 @@ C 278.497479 84.136441 278.0567 85.200576 278.0567 86.31
 C 278.0567 87.419424 278.497479 88.483559 279.28196 89.26804 
 C 280.066441 90.052521 281.130576 90.4933 282.24 90.4933 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #3178c6"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #3178c6"/>
    </g>
    <g id="text_10">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="88.960008" transform="rotate(-0 296.64 88.960008)">TypeScript</text>
@@ -114,7 +114,7 @@ C 278.497479 104.026441 278.0567 105.090576 278.0567 106.2
 C 278.0567 107.309424 278.497479 108.373559 279.28196 109.15804 
 C 280.066441 109.942521 281.130576 110.3833 282.24 110.3833 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #89e051"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #89e051"/>
    </g>
    <g id="text_13">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="108.850008" transform="rotate(-0 296.64 108.850008)">Shell</text>
@@ -136,7 +136,7 @@ C 278.497479 123.916441 278.0567 124.980576 278.0567 126.09
 C 278.0567 127.199424 278.497479 128.263559 279.28196 129.04804 
 C 280.066441 129.832521 281.130576 130.2733 282.24 130.2733 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #e34c26"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #e34c26"/>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="128.739609" transform="rotate(-0 296.64 128.739609)">HTML</text>
@@ -158,7 +158,7 @@ C 278.497479 143.806441 278.0567 144.870576 278.0567 145.98
 C 278.0567 147.089424 278.497479 148.153559 279.28196 148.93804 
 C 280.066441 149.722521 281.130576 150.1633 282.24 150.1633 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #663399"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #663399"/>
    </g>
    <g id="text_19">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="148.629609" transform="rotate(-0 296.64 148.629609)">CSS</text>
@@ -180,7 +180,7 @@ C 278.497479 163.696441 278.0567 164.760576 278.0567 165.87
 C 278.0567 166.979424 278.497479 168.043559 279.28196 168.82804 
 C 280.066441 169.612521 281.130576 170.0533 282.24 170.0533 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #c1f12e"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #c1f12e"/>
    </g>
    <g id="text_22">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="168.520008" transform="rotate(-0 296.64 168.520008)">Batch</text>
@@ -202,7 +202,7 @@ C 278.497479 183.586441 278.0567 184.650576 278.0567 185.76
 C 278.0567 186.869424 278.497479 187.933559 279.28196 188.71804 
 C 280.066441 189.502521 281.130576 189.9433 282.24 189.9433 
 z
-" clip-path="url(#p4e720d0c9f)" style="fill: #8b949e"/>
+" clip-path="url(#pc11b4413bd)" style="fill: #8b949e"/>
    </g>
    <g id="text_25">
     <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #24292f" x="296.64" y="188.410008" transform="rotate(-0 296.64 188.410008)">Other</text>
@@ -328,7 +328,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p4e720d0c9f">
+  <clipPath id="pc11b4413bd">
    <rect x="0" y="0" width="604.8" height="212.4"/>
   </clipPath>
  </defs>
