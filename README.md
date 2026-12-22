@@ -15,7 +15,7 @@
 ## Code Lines by Language
 
 <!-- CODE_LINES_SUMMARY:START -->
-<p><kbd>Added</kbd>&nbsp;&nbsp;<b>160,090</b> lines&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Languages</kbd>&nbsp;&nbsp;<b>10</b></p>
+<p><kbd>Added</kbd>&nbsp;&nbsp;<b>64,925</b> lines&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Languages</kbd>&nbsp;&nbsp;<b>14</b></p>
 <!-- CODE_LINES_SUMMARY:END -->
 
 <p align="center">
@@ -29,7 +29,7 @@
 ## Token Usage
 
 <!-- VIBE_SUMMARY:START -->
-<p><kbd>Total</kbd>&nbsp;&nbsp;<b>4.64B</b> tokens&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Active Days</kbd>&nbsp;&nbsp;<b>181</b>&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Daily Avg</kbd>&nbsp;&nbsp;<b>25.6M</b></p>
+<p><kbd>Total</kbd>&nbsp;&nbsp;<b>4.66B</b> tokens&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Active Days</kbd>&nbsp;&nbsp;<b>181</b>&nbsp;&nbsp;·&nbsp;&nbsp;<kbd>Daily Avg</kbd>&nbsp;&nbsp;<b>25.7M</b></p>
 <!-- VIBE_SUMMARY:END -->
 
 <p align="center">
