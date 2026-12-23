@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 
-from .render_svg import DIVIDER_COLORS, FONT_SANS, THEMES
+from .render_svg import FONT_SANS, THEMES
 
 # Standard 16x16 GitHub Octicon paths (single-color, minimal linework).
 ICON_PATHS: dict[str, tuple[str, ...]] = {
@@ -48,14 +48,17 @@ ICON_PATHS: dict[str, tuple[str, ...]] = {
 }
 
 
-def build_github_stats_svg(
+def build_github_stats_group(
     stats_dict: dict[str, Any],
     theme_name: str,
+    x_left: float = 2.0,
+    x_right: float = 216.0,
+    header_y: float = 19.0,
+    first_row_y: float = 50.0,
+    row_step: float = 29.0,
 ) -> str:
+    """Build vertical GitHub activity stats SVG fragment with ACTIVITIES heading."""
     t = THEMES[theme_name]
-    divider = DIVIDER_COLORS[theme_name]
-    width, height = 840, 74
-
     items = [
         ("commits", "COMMITS", int(stats_dict.get("total_commits", 0))),
         ("stars", "STARS", int(stats_dict.get("total_stars", 0))),
@@ -64,30 +67,21 @@ def build_github_stats_svg(
         ("contributed", "CONTRIBUTED", int(stats_dict.get("contributed_repos", 0))),
     ]
 
-    col_w = width / len(items)
-    icon_size = 14.0
+    icon_size = 13.0
     icon_scale = icon_size / 16.0
-    icon_top = 8.0
-    label_y = 36.5
-    value_y = 64.0
+    label_x = x_left + 22.0
 
     parts: list[str] = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-        f'viewBox="0 0 {width} {height}" role="img" aria-label="GitHub Stats">',
+        f'<text x="{x_left:.1f}" y="{header_y:.1f}" text-anchor="start" '
+        f'font-family="{FONT_SANS}" font-size="11" font-weight="600" '
+        f'letter-spacing="0.9" fill="{t["muted"]}">ACTIVITIES</text>'
     ]
 
-    for idx in range(1, len(items)):
-        dx = idx * col_w
-        parts.append(
-            f'<line x1="{dx:.1f}" y1="14" x2="{dx:.1f}" y2="{height - 14}" '
-            f'stroke="{divider}" stroke-width="1" />'
-        )
-
     for idx, (icon_key, label, value) in enumerate(items):
-        cx = (idx + 0.5) * col_w
-        icon_x = cx - icon_size / 2.0
+        cy = first_row_y + idx * row_step
+        icon_y = cy - icon_size / 2.0
         parts.append(
-            f'<g transform="translate({icon_x:.2f}, {icon_top:.2f}) scale({icon_scale:.4f})" '
+            f'<g transform="translate({x_left:.2f}, {icon_y:.2f}) scale({icon_scale:.4f})" '
             f'fill="{t["muted"]}" opacity="0.85">'
         )
         for d in ICON_PATHS[icon_key]:
@@ -95,18 +89,39 @@ def build_github_stats_svg(
         parts.append("</g>")
 
         parts.append(
-            f'<text x="{cx:.1f}" y="{label_y:.1f}" text-anchor="middle" '
-            f'font-family="{FONT_SANS}" font-size="10" font-weight="600" '
-            f'letter-spacing="1.0" fill="{t["muted"]}">{escape(label)}</text>'
+            f'<text x="{label_x:.1f}" y="{cy + 4.0:.1f}" text-anchor="start" '
+            f'font-family="{FONT_SANS}" font-size="10.5" font-weight="600" '
+            f'letter-spacing="0.7" fill="{t["muted"]}">{escape(label)}</text>'
         )
         parts.append(
-            f'<text x="{cx:.1f}" y="{value_y:.1f}" text-anchor="middle" '
-            f'font-family="{FONT_SANS}" font-size="24" font-weight="700" '
-            f'letter-spacing="-0.4" fill="{t["title"]}">{escape(f"{value:,}")}</text>'
+            f'<text x="{x_right:.1f}" y="{cy + 5.0:.1f}" text-anchor="end" '
+            f'font-family="{FONT_SANS}" font-size="15.5" font-weight="700" '
+            f'letter-spacing="-0.2" fill="{t["title"]}">{escape(f"{value:,}")}</text>'
         )
 
-    parts.append("</svg>")
-    return "\n".join(parts) + "\n"
+    return "\n".join(parts)
+
+
+def build_github_stats_svg(
+    stats_dict: dict[str, Any],
+    theme_name: str,
+) -> str:
+    width, height = 228, 192
+    body = build_github_stats_group(
+        stats_dict,
+        theme_name,
+        x_left=2.0,
+        x_right=216.0,
+        header_y=19.0,
+        first_row_y=50.0,
+        row_step=29.0,
+    )
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-label="GitHub Activities">\n'
+        f"{body}\n"
+        "</svg>\n"
+    )
 
 
 def render_github_stats_svgs(

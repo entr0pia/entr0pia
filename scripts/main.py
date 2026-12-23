@@ -24,8 +24,7 @@ from .github_stats import (
     load_github_stats,
     save_github_stats,
 )
-from .render_pie import render_language_pie_svgs
-from .render_stats import render_github_stats_svgs
+from .render_overview import render_overview_svgs
 from .render_svg import render_vibe_usage_svgs
 from .vibe_usage import update_vibe_usage_cache
 
@@ -85,15 +84,10 @@ def update_readme(
     vibe_data: dict[str, Any],
     readme_path: Path = README_PATH,
 ) -> None:
-    stats_block = _picture_block(
-        "GitHub Stats",
-        "./assets/github-stats-light.svg",
-        "./assets/github-stats-dark.svg",
-    )
-    code_block = _picture_block(
-        "Code Lines by Language",
-        "./assets/languages-light.svg",
-        "./assets/languages-dark.svg",
+    overview_block = _picture_block(
+        "GitHub Activities and Code Lines by Language",
+        "./assets/overview-light.svg",
+        "./assets/overview-dark.svg",
     )
     vibe_block = _picture_block(
         "Vibe Usage",
@@ -102,8 +96,7 @@ def update_readme(
     )
 
     content = readme_path.read_text(encoding="utf-8")
-    content = _replace_section(content, "GITHUB_STATS", stats_block)
-    content = _replace_section(content, "CODE_LINES_SUMMARY", code_block)
+    content = _replace_section(content, "OVERVIEW", overview_block)
     content = _replace_section(content, "VIBE_SUMMARY", vibe_block)
     readme_path.write_text(content, encoding="utf-8")
     print(f"[readme] updated {readme_path}")
@@ -200,8 +193,7 @@ def main() -> None:
             )
 
     rendered = []
-    rendered.extend(render_github_stats_svgs(stats_dict, ASSETS_DIR))
-    rendered.extend(render_language_pie_svgs(language_totals, ASSETS_DIR))
+    rendered.extend(render_overview_svgs(stats_dict, language_totals, ASSETS_DIR))
     rendered.extend(render_vibe_usage_svgs(vibe_data, ASSETS_DIR, tz_name=TIMEZONE_NAME))
     update_readme(stats_dict, language_totals, vibe_data)
     print(f"[render] generated {len(rendered)} SVG files in {ASSETS_DIR}")

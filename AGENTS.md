@@ -11,11 +11,12 @@ GitHub Profile repository for `entr0pia`. A scheduled GitHub Action runs a Pytho
 - `scripts/code_lines.py`: Bare blobless cloning (`git clone --bare --filter=blob:none`), `git log --all --no-merges --regexp-ignore-case --author=... --numstat`, private repo name redaction (`private:<sha256[:16]>`), per-repo daily cache, and idempotent rolling-window updates.
 - `scripts/vibe_usage.py`: `vibefriends.com/api/usage` client with retry/backoff, `Asia/Shanghai` day bucketing, cached + non-cached token aggregation (`all_tokens`), and incremental cache updates starting from `2026-01-01`.
 - `scripts/render_svg.py`: Pure-SVG generator for the rolling 53-week `Vibe Usage` dot-matrix heatmap (`assets/vibe-usage-{light,dark}.svg`) and `get_rolling_year_bounds()`.
-- `scripts/render_pie.py`: `matplotlib` (`Agg`, `svg.fonttype="none"`) transparent donut chart generator (`assets/languages-{light,dark}.svg`).
+- `scripts/render_pie.py`: `matplotlib` (`Agg`, `svg.fonttype="none"`) transparent donut chart panel generator (top 4 languages + `Other`).
+- `scripts/render_overview.py`: Composite single-row SVG generator combining vertical GitHub activities and language breakdown with a light divider (`assets/overview-{light,dark}.svg`).
 - `scripts/main.py`: CLI entrypoint coordinating API fetches, cache updates, SVG rendering, and `README.md` marker replacements.
 - `.github/workflows/update-stats.yml`: Daily cron (`17 16 * * *`, 00:17 Asia/Shanghai) and manual `workflow_dispatch` with optional `force_full` boolean input.
 - `data/`: Committed JSON caches (`github_stats.json`, `vibe_usage_cache.json`, and `code_lines_cache.json` once first real scan runs on CI).
-- `assets/`: Committed theme-aware transparent SVGs (`languages-{light,dark}.svg`, `vibe-usage-{light,dark}.svg`).
+- `assets/`: Committed theme-aware transparent SVGs (`overview-{light,dark}.svg`, `vibe-usage-{light,dark}.svg`).
 
 ## Setup Commands
 
@@ -58,8 +59,7 @@ On Windows PowerShell, prefix with `$env:PYTHONUTF8=1;` to avoid encoding issues
 - `README.md` must stay in English with no CJK characters.
 - Prefer GitHub-sanitized HTML for structured text (`<table>`, `<sub>`, `<h3>`, `<kbd>`, `<b>`, `<picture>`). Do not use `style=`, `class=`, `<style>`, or `<script>`.
 - Keep the auto-updated comment markers intact in `README.md`:
-  - `<!-- GITHUB_STATS:START -->` … `<!-- GITHUB_STATS:END -->`
-  - `<!-- CODE_LINES_SUMMARY:START -->` … `<!-- CODE_LINES_SUMMARY:END -->`
+  - `<!-- OVERVIEW:START -->` … `<!-- OVERVIEW:END -->`
   - `<!-- VIBE_SUMMARY:START -->` … `<!-- VIBE_SUMMARY:END -->`
 - Keep SVGs transparent with matching light and dark variants, no outer card borders, and English labels only.
 - `Vibe Usage` is a rolling 53-week grid ending today with `Mon` / `Wed` / `Fri` on the left, dynamic `Dec`–`Dec` month labels on top, `Less` … `More` at bottom-right, and blank bottom-left.

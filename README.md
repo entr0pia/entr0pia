@@ -1,26 +1,14 @@
 **GitHub Stats**
 
-<!-- GITHUB_STATS:START -->
+<!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
-    <img alt="GitHub Stats" src="./assets/github-stats-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+    <img alt="GitHub Activities and Code Lines by Language" src="./assets/overview-light.svg" width="100%" />
   </picture>
 </p>
-<!-- GITHUB_STATS:END -->
-
-**Code Lines by Language**
-
-<!-- CODE_LINES_SUMMARY:START -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-    <img alt="Code Lines by Language" src="./assets/languages-light.svg" width="100%" />
-  </picture>
-</p>
-<!-- CODE_LINES_SUMMARY:END -->
+<!-- OVERVIEW:END -->
 
 **Token Usage**
 

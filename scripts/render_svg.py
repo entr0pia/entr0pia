@@ -62,6 +62,7 @@ def build_inline_summary_svg(
     theme_name: str,
     x: float = 2.0,
     y: float = 22.0,
+    anchor: str = "start",
 ) -> str:
     """Build a single-line inline metric strip using flowing tspans."""
     t = THEMES[theme_name]
@@ -89,7 +90,7 @@ def build_inline_summary_svg(
                 f'font-weight="400">{escape(unit)}</tspan>'
             )
     return (
-        f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="start" '
+        f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{escape(anchor)}" '
         f'font-family="{FONT_SANS}">' + "".join(spans) + "</text>"
     )
 
