@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Vibe Usage Heatmap">
-<text x="2.0" y="19.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><tspan fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">TOTAL</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">4.74B</tspan><tspan dx="4" fill="#8B949E" font-size="12.5" font-weight="400">tokens</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">ACTIVE DAYS</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">182</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">DAILY AVG</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">26.0M</tspan></text>
+<text x="2.0" y="19.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><tspan fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">TOTAL</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">5.00B</tspan><tspan dx="4" fill="#8B949E" font-size="12.5" font-weight="400">tokens</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">ACTIVE DAYS</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">183</tspan><tspan dx="14" fill="#30363D" font-size="13" font-weight="300">|</tspan><tspan dx="14" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="0.9">DAILY AVG</tspan><tspan dx="7" fill="#F0F6FC" font-size="16" font-weight="700" letter-spacing="-0.2">27.3M</tspan></text>
 <text x="35.00" y="45.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Dec</text>
 <text x="65.20" y="45.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Jan</text>
 <text x="125.60" y="45.00" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E">Feb</text>
@@ -175,7 +175,7 @@
 <circle cx="372.20" cy="86.00" r="5.0" fill="#009D64"/>
 <circle cx="372.20" cy="100.00" r="5.0" fill="#007A4D"/>
 <circle cx="372.20" cy="114.00" r="5.0" fill="#16C482"/>
-<circle cx="372.20" cy="128.00" r="5.0" fill="#16C482"/>
+<circle cx="372.20" cy="128.00" r="5.0" fill="#009D64"/>
 <circle cx="372.20" cy="142.00" r="5.0" fill="#0C5D3E"/>
 <circle cx="387.30" cy="58.00" r="5.0" fill="#21262D"/>
 <circle cx="387.30" cy="72.00" r="5.0" fill="#16C482"/>
@@ -322,7 +322,7 @@
 <circle cx="689.30" cy="86.00" r="5.0" fill="#16C482"/>
 <circle cx="689.30" cy="100.00" r="5.0" fill="#39DC9F"/>
 <circle cx="689.30" cy="114.00" r="5.0" fill="#6EF2C0"/>
-<circle cx="689.30" cy="128.00" r="5.0" fill="#39DC9F"/>
+<circle cx="689.30" cy="128.00" r="5.0" fill="#16C482"/>
 <circle cx="689.30" cy="142.00" r="5.0" fill="#16C482"/>
 <circle cx="704.40" cy="58.00" r="5.0" fill="#21262D"/>
 <circle cx="704.40" cy="72.00" r="5.0" fill="#39DC9F"/>
@@ -384,7 +384,7 @@
 <circle cx="825.20" cy="72.00" r="5.0" fill="#6EF2C0"/>
 <circle cx="825.20" cy="86.00" r="5.0" fill="#39DC9F"/>
 <circle cx="825.20" cy="100.00" r="5.0" fill="#39DC9F"/>
-<circle cx="825.20" cy="114.00" r="5.0" fill="#21262D"/>
+<circle cx="825.20" cy="114.00" r="5.0" fill="#6EF2C0"/>
 <text x="695.40" y="167.00" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Less</text>
 <circle cx="705.40" cy="163.00" r="4.6" fill="#0E442F"/>
 <circle cx="719.20" cy="163.00" r="4.6" fill="#0C5D3E"/>
