@@ -6,11 +6,11 @@
     "风沐白"
   ],
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-26T12:54:55+00:00",
+  "updated_at": "2026-12-26T19:26:51+00:00",
   "repos": {
     "entr0pia/LearnGraph": {
       "pushed_at": "2026-12-23T15:04:31Z",
-      "scanned_at": "2026-12-26T12:54:31+00:00",
+      "scanned_at": "2026-12-26T19:26:26+00:00",
       "commits": {
         "bf6468616bb3e95c": {
           "date": "2026-12-21",
@@ -39,8 +39,8 @@
       }
     },
     "entr0pia/entr0pia": {
-      "pushed_at": "2026-12-25T20:36:24Z",
-      "scanned_at": "2026-12-26T12:54:29+00:00",
+      "pushed_at": "2026-12-26T12:54:58Z",
+      "scanned_at": "2026-12-26T19:26:24+00:00",
       "commits": {
         "2f0df6ff6f2b0a9c": {
           "date": "2026-12-22",
@@ -160,7 +160,7 @@
     },
     "entr0pia/vertext-ai-proxy": {
       "pushed_at": "2026-12-25T06:50:52Z",
-      "scanned_at": "2026-12-26T12:54:30+00:00",
+      "scanned_at": "2026-12-26T19:26:25+00:00",
       "commits": {
         "11b6aefeb28340cf": {
           "date": "2026-10-27",
@@ -381,8 +381,8 @@
       }
     },
     "entr0pia/rlsms": {
-      "pushed_at": "2026-12-26T12:45:17Z",
-      "scanned_at": "2026-12-26T12:54:31+00:00",
+      "pushed_at": "2026-12-26T12:59:38Z",
+      "scanned_at": "2026-12-26T19:26:29+00:00",
       "commits": {
         "072f938d259f4a37": {
           "date": "2026-11-14",
@@ -617,6 +617,16 @@
         "a800de9c933f63b3": {
           "date": "2026-12-26",
           "at": 1798285273,
+          "langs": {
+            "Groovy": [
+              2,
+              2
+            ]
+          }
+        },
+        "fe5dee1ec0d1e031": {
+          "date": "2026-12-26",
+          "at": 1798289937,
           "langs": {
             "Groovy": [
               2,
@@ -4032,18 +4042,18 @@
       "commits": {}
     },
     "ScoopInstaller/Versions": {
-      "pushed_at": "2026-12-26T06:15:18Z",
-      "scanned_at": "2026-12-26T12:54:46+00:00",
+      "pushed_at": "2026-12-26T15:00:14Z",
+      "scanned_at": "2026-12-26T19:26:41+00:00",
       "commits": {}
     },
     "ScoopInstaller/Main": {
-      "pushed_at": "2026-12-26T12:26:02Z",
-      "scanned_at": "2026-12-26T12:54:51+00:00",
+      "pushed_at": "2026-12-26T16:23:27Z",
+      "scanned_at": "2026-12-26T19:26:47+00:00",
       "commits": {}
     },
     "anomalyco/opencode": {
-      "pushed_at": "2026-12-26T12:11:02Z",
-      "scanned_at": "2026-12-26T12:54:41+00:00",
+      "pushed_at": "2026-12-26T18:47:08Z",
+      "scanned_at": "2026-12-26T19:26:40+00:00",
       "commits": {}
     },
     "davnn/uv-pack": {
@@ -4053,7 +4063,7 @@
     },
     "jianshuo/ccglass": {
       "pushed_at": "2026-12-25T02:01:51Z",
-      "scanned_at": "2026-12-26T12:54:44+00:00",
+      "scanned_at": "2026-12-26T19:26:41+00:00",
       "commits": {
         "7569d2e8f3cc1efb": {
           "date": "2026-06-08",
@@ -4068,8 +4078,8 @@
       }
     },
     "HapeLee/legado-with-MD3": {
-      "pushed_at": "2026-12-25T16:19:45Z",
-      "scanned_at": "2026-12-26T12:54:44+00:00",
+      "pushed_at": "2026-12-26T17:47:56Z",
+      "scanned_at": "2026-12-26T19:26:42+00:00",
       "commits": {
         "c5b7edeebe5a92f3": {
           "date": "2026-11-30",
@@ -4115,7 +4125,7 @@
     },
     "SunnyBoy-y/LearnGraph": {
       "pushed_at": "2026-12-26T11:05:32Z",
-      "scanned_at": "2026-12-26T12:54:45+00:00",
+      "scanned_at": "2026-12-26T19:26:42+00:00",
       "commits": {
         "bf6468616bb3e95c": {
           "date": "2026-12-21",
@@ -4144,8 +4154,8 @@
       }
     },
     "ScoopInstaller/Extras": {
-      "pushed_at": "2026-12-26T12:26:01Z",
-      "scanned_at": "2026-12-26T12:54:55+00:00",
+      "pushed_at": "2026-12-26T19:19:15Z",
+      "scanned_at": "2026-12-26T19:26:51+00:00",
       "commits": {}
     },
     "private:1ac5475e3acbf2e1": {
@@ -4682,7 +4692,7 @@
     },
     "entr0pia/SwitchyOmega-Whitelist": {
       "pushed_at": "2026-12-25T17:11:55Z",
-      "scanned_at": "2026-12-26T12:54:29+00:00",
+      "scanned_at": "2026-12-26T19:26:24+00:00",
       "commits": {
         "e24edfab9204f7cd": {
           "date": "2021-01-08",
@@ -4828,7 +4838,7 @@
     },
     "entr0pia/cipher-box-rs": {
       "pushed_at": "2026-12-25T14:29:51Z",
-      "scanned_at": "2026-12-26T12:54:31+00:00",
+      "scanned_at": "2026-12-26T19:26:26+00:00",
       "commits": {
         "ecda60c90020ef9a": {
           "date": "2026-12-23",
@@ -4874,7 +4884,7 @@
     },
     "entr0pia/github-profile-template": {
       "pushed_at": "2026-12-24T15:05:23Z",
-      "scanned_at": "2026-12-26T12:54:30+00:00",
+      "scanned_at": "2026-12-26T19:26:25+00:00",
       "commits": {
         "069d659908d42c07": {
           "date": "2026-12-24",
@@ -4890,12 +4900,12 @@
     },
     "Xposed-Modules-Repo/io.github.entr0pia.googlediscoverbridge": {
       "pushed_at": "2026-12-25T12:50:23Z",
-      "scanned_at": "2026-12-26T12:54:29+00:00",
+      "scanned_at": "2026-12-26T19:26:25+00:00",
       "commits": {}
     },
     "entr0pia/GoogleDiscoverBridge": {
       "pushed_at": "2026-12-25T14:27:53Z",
-      "scanned_at": "2026-12-26T12:54:29+00:00",
+      "scanned_at": "2026-12-26T19:26:25+00:00",
       "commits": {
         "e40c28383d77c0dc": {
           "date": "2026-12-25",
@@ -4948,8 +4958,8 @@
       78
     ],
     "Groovy": [
-      144,
-      105
+      146,
+      107
     ],
     "PowerShell": [
       95,
