@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-29T00:13:42+00:00",
+  "updated_at": "2026-12-29T14:56:39+00:00",
   "daily": {
     "2026-01-01": {
       "total_tokens": 0,
@@ -2537,19 +2537,19 @@
       "estimated_cost": 3.646789
     },
     "2026-12-29": {
-      "total_tokens": 0,
-      "cached_input_tokens": 0,
+      "total_tokens": 133210557,
+      "cached_input_tokens": 125428217,
       "cache_creation_tokens": 0,
-      "all_tokens": 0,
-      "estimated_cost": 0.0
+      "all_tokens": 258638774,
+      "estimated_cost": 26.182071
     }
   },
   "summary": {
-    "all_tokens": 5392632257,
-    "total_tokens": 778086239,
-    "cached_input_tokens": 4614506536,
-    "estimated_cost": 1412.9584,
-    "active_days": 187,
+    "all_tokens": 5651271031,
+    "total_tokens": 911296796,
+    "cached_input_tokens": 4739934753,
+    "estimated_cost": 1439.1404,
+    "active_days": 188,
     "tracked_days": 363
   }
 }
