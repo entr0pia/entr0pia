@@ -384,6 +384,7 @@
 <circle cx="825.20" cy="86.00" r="5.0" fill="#6EF2C0"/>
 <circle cx="825.20" cy="100.00" r="5.0" fill="#6EF2C0"/>
 <circle cx="825.20" cy="114.00" r="5.0" fill="#16C482"/>
+<circle cx="825.20" cy="128.00" r="5.0" fill="#21262D"/>
 <text x="695.40" y="167.00" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Less</text>
 <circle cx="705.40" cy="163.00" r="4.6" fill="#0E442F"/>
 <circle cx="719.20" cy="163.00" r="4.6" fill="#0C5D3E"/>
