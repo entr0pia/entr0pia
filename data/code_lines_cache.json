@@ -6,7 +6,7 @@
     "风沐白"
   ],
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-31T21:25:40+00:00",
+  "updated_at": "2027-01-01T14:53:47+00:00",
   "repos": {
     "entr0pia/DocDD-Skills": {
       "pushed_at": "2026-12-27T04:04:51Z",
@@ -15,7 +15,7 @@
     },
     "private:fdc384d4b59f6649": {
       "pushed_at": "2026-12-30T15:10:11Z",
-      "scanned_at": "2026-12-31T21:25:28+00:00",
+      "scanned_at": "2027-01-01T14:53:35+00:00",
       "commits": {
         "4b00b0de1e7d60fe": {
           "date": "2026-12-29",
@@ -84,8 +84,8 @@
       }
     },
     "entr0pia/entr0pia": {
-      "pushed_at": "2026-12-31T14:25:01Z",
-      "scanned_at": "2026-12-31T21:25:25+00:00",
+      "pushed_at": "2026-12-31T21:25:42Z",
+      "scanned_at": "2027-01-01T14:53:32+00:00",
       "commits": {
         "2f0df6ff6f2b0a9c": {
           "date": "2026-12-22",
@@ -278,7 +278,7 @@
     },
     "entr0pia/SwitchyOmega-Whitelist": {
       "pushed_at": "2026-12-31T17:50:35Z",
-      "scanned_at": "2026-12-31T21:25:25+00:00",
+      "scanned_at": "2027-01-01T14:53:32+00:00",
       "commits": {
         "e24edfab9204f7cd": {
           "date": "2021-01-08",
@@ -3421,13 +3421,13 @@
       }
     },
     "anomalyco/opencode": {
-      "pushed_at": "2026-12-31T21:13:06Z",
-      "scanned_at": "2026-12-31T21:25:35+00:00",
+      "pushed_at": "2027-01-01T14:35:54Z",
+      "scanned_at": "2027-01-01T14:53:43+00:00",
       "commits": {}
     },
     "ScoopInstaller/Versions": {
-      "pushed_at": "2026-12-31T16:32:20Z",
-      "scanned_at": "2026-12-31T21:25:34+00:00",
+      "pushed_at": "2027-01-01T12:59:02Z",
+      "scanned_at": "2027-01-01T14:53:41+00:00",
       "commits": {}
     },
     "davnn/uv-pack": {
@@ -3437,12 +3437,12 @@
     },
     "jianshuo/ccglass": {
       "pushed_at": "2026-12-28T03:45:40Z",
-      "scanned_at": "2026-12-31T21:25:35+00:00",
+      "scanned_at": "2027-01-01T14:53:43+00:00",
       "commits": {}
     },
     "SunnyBoy-y/LearnGraph": {
       "pushed_at": "2026-12-29T07:18:35Z",
-      "scanned_at": "2026-12-31T21:25:36+00:00",
+      "scanned_at": "2027-01-01T14:53:43+00:00",
       "commits": {
         "bf6468616bb3e95c": {
           "date": "2026-12-21",
@@ -3471,8 +3471,8 @@
       }
     },
     "HapeLee/legado-with-MD3": {
-      "pushed_at": "2026-12-31T13:59:52Z",
-      "scanned_at": "2026-12-31T21:25:36+00:00",
+      "pushed_at": "2027-01-01T09:24:33Z",
+      "scanned_at": "2027-01-01T14:53:43+00:00",
       "commits": {
         "c5b7edeebe5a92f3": {
           "date": "2026-11-30",
@@ -3497,18 +3497,18 @@
       }
     },
     "ScoopInstaller/Main": {
-      "pushed_at": "2026-12-31T20:24:11Z",
-      "scanned_at": "2026-12-31T21:25:37+00:00",
+      "pushed_at": "2027-01-01T12:39:59Z",
+      "scanned_at": "2027-01-01T14:53:45+00:00",
       "commits": {}
     },
     "ScoopInstaller/Extras": {
-      "pushed_at": "2026-12-31T20:23:27Z",
-      "scanned_at": "2026-12-31T21:25:40+00:00",
+      "pushed_at": "2027-01-01T12:51:15Z",
+      "scanned_at": "2027-01-01T14:53:47+00:00",
       "commits": {}
     },
     "entr0pia/vertex-ai-proxy": {
       "pushed_at": "2026-12-30T02:16:56Z",
-      "scanned_at": "2026-12-31T21:25:25+00:00",
+      "scanned_at": "2027-01-01T14:53:36+00:00",
       "commits": {
         "11b6aefeb28340cf": {
           "date": "2026-10-27",
